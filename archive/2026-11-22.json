@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-22",
+  "updatedAt": "2026-11-22T07:42:38.418Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Bahrain says Iranian attack hits；Iran strikes 3 tankers as；China's Power Growth Exceeds Africa's。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 3,
+      "politics": 6,
+      "economy": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Bahrain says Iranian attack hits industrial facility, causes fire",
+      "description": "Bahrain said on ‌Saturday that an Iranian attack had struck and damaged a civilian industrial facility, causing a ​fire but no injuries, the ​latest incident as hostilities spread across the ⁠Middle E",
+      "url": "https://www.reuters.com/world/middle-east/bahrain-warns-residents-potential-threat-iran-conflict-persists-2026-11-21/",
+      "imageUrl": "https://www.reuters.com/resizer/v2/466BJJQ7PVGY5O53NZ3KL65MHM.png?auth=b9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca&height=1005&width=1920&quality=80&smart=true",
+      "source": "Reuters",
+      "authoritative": true,
+      "publishedAt": "2026-11-21T19:41:01Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Iran strikes 3 tankers as it shows off missile launchers, and other Mideast news",
+      "description": "Iran has unveiled a new missile launcher at an underground facility",
+      "url": "https://abcnews.com/Business/wireStory/iran-strikes-3-tankers-shows-off-missile-launchers-138345075",
+      "imageUrl": "https://i.abcnewsfe.com/a/0e762c80-ee4d-4aa7-bdeb-2a79100c9094/wirestory_29159a6f3365ff447c0ccbd1d7260f75_16x9.jpg?w=1600",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "authoritative": true,
+      "publishedAt": "2026-11-21T19:39:25Z",
+      "category": "conflict",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "China's Power Growth Exceeds Africa's Entire Grid",
+      "description": "EIA data show Africa's 54 countries added 24.8 GW of electricity capacity from 2019 to 2024, against China's 1,351 GW. What it means for industrial growth.",
+      "url": "https://uchumi360.com/i/e/china-added-428-electricity",
+      "imageUrl": "https://uchumi360.com/social-card/6b01f13c75fb0_1795289404-75e61db83a6f59ac-1200x630.jpg",
+      "source": "Uchumi360",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:34:18Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "34 American Customs Other Countries Find Confusing",
+      "description": "From tipping culture to giant portions, see which everyday American habits leave people abroad baffled, amused, and shocked.",
+      "url": "https://www.buzzfeed.com/jake_farrington/american-traditions-weird-to-other-countries-reddit",
+      "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/22/thumb/N1PQpTgav.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+      "source": "BuzzFeed",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:31:02Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "MH370 families want investigation to focus more on debris from plane",
+      "description": "MH370 families want investigation to focus more on debris from plane | Asia News - Yeni Safak English",
+      "url": "https://en.yenisafak.com/world/mh370-families-want-investigation-to-focus-more-on-debris-from-plane-2574770",
+      "imageUrl": "https://img.piri.net/resim/imagecrop/2016/12/04/04/25/resized_e2b85-474a2a55mh370.jpg",
+      "source": "Yeni Safak English",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:29:31Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Reflecting on Purana Qila's history, Pakistan minister invokes Humanyun & Sher Shah Suri at SCO civilisational dialogue to assert cultural diversity",
+      "description": "NEW DELHI: Venue of the first civilisational dialogue under the Shanghai Cooperation Organisation Forum, Purana Qila symbolised civilisational continuity",
+      "url": "https://timesofindia.indiatimes.com/india/reflecting-on-purana-qilas-history-pakistan-minister-invokes-humanyun-sher-shah-suri-at-sco-civilisational-dialogue-to-assert-cultural-diversity/articleshow/136062370.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136062415,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:20:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "raped by three men' then fatally hit by car",
+      "description": "(Warning: Distressing content) Madison Brooks died aged 19 after she was hit by a car following an alleged gang rape.",
+      "url": "https://www.aol.co.uk/articles/horror-teen-gang-raped-three-190700000.html",
+      "imageUrl": "https://hermes.media.transform.aol.com/bf5302e3bf2c868ec7ee60007e2e1c9c32144c80/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/21/06508c9b-e1ca-348b-9d2d-6651960081bb/c3cac1a0-0884-42d4-883e-9131e1c10ab6.jpg",
+      "source": "AOL.co.uk",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:15:00Z",
+      "category": "conflict",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Somalia vows not to allow its territory to fuel conflicts in Yemen, Sudan",
+      "description": "Somalia will not allow its territory, ports or airspace to be used to fuel conflicts in Yemen, Sudan or any other country, National Security Adviser Aweis Hagi Yusuf Ahmed said Friday amid escalating ",
+      "url": "https://www.hiiraan.com/politics4/2026/Nov/206819/somalia_vows_not_to_allow_its_territory_to_fuel_conflicts_in_yemen_sudan.aspx",
+      "imageUrl": "https://www.hiiraan.com/uploads/2026/11/179524538227-8-2025-Somalia.jpg",
+      "source": "Hiiraan Online",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:11:11Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "EU Naval Force Hosts Somali Navy Chief as Maritime Security Cooperation Intensifies",
+      "description": "MOGADISHU, Somalia — The European Union Naval Force Operation ATALANTA hosted the Commander of the Somali Navy and Coast Guard, Colonel Mohamed Abdulqadir “Shariif,” aboard its flagship on November 17",
+      "url": "https://horseedmedia.net/eu-naval-force-hosts-somali-navy-chief-as-maritime-security-cooperation-intensifies/427829/",
+      "imageUrl": "https://horseedmedia.net/wp-content/uploads/2026/11/EUNAVFOR-Somali-Navy-211126.webp",
+      "source": "Horseed Media",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T19:00:22Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Six Somali Supreme Court Judges File Case at East African Court of Justice",
+      "description": "ARUSHA, Six Somali Supreme Court judges have filed a case against the Federal Republic of Somalia at the East African Court of Justice, after the court’s First Instance Division issued a notification ",
+      "url": "https://www.ftlsomalia.com/six-somali-supreme-court-judges-file-case-at-east-african-court-of-justice/",
+      "imageUrl": "https://ftlsomalia.com/wp-content/uploads/2026/11/Baashe-Yusuf-Ahmed-Supreme-Court.webp",
+      "source": "www.ftlsomalia.com",
+      "authoritative": false,
+      "publishedAt": "2026-11-21T18:58:59Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

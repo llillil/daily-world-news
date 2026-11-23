@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-23",
+  "updatedAt": "2026-11-23T08:31:59.867Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Democrats win largest House majority；Drones hit UN building, residential；258 seats secured: US Democrats。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "policy": 3,
+      "politics": 6,
+      "conflict": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Democrats win largest House majority since 1992 after flipping North Carolina seat",
+      "description": "Democrats have now won at least 258 seats in the midterms compared to Republicans, who hold at least 173 seats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2aab/live/8ca719f0-e6b0-11f1-b45e-bf1e220bd648.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-11-22T20:26:24Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Drones hit UN building, residential area in Khartoum",
+      "description": "The drones targeted Khartoum, damaging a UN building in the residential area. The UN agency deemed it unacceptable that humanitarian workers were exposed to such danger.",
+      "url": "https://www.dw.com/en/sudan-khartoum-drone-strike-un-building/a-80015122",
+      "imageUrl": "https://static.dw.com/image/80015041_6.jpg",
+      "source": "DW.com",
+      "authoritative": true,
+      "publishedAt": "2026-11-22T20:26:23Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "258 seats secured: US Democrats win largest House tally since 1992",
+      "description": "US Democrats have secured their largest House majority in more than three decades, winning at least 258 seats in the 435-member chamber after a closely",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/258-seats-secured-us-democrats-win-largest-house-tally-since-1992/articleshow/136083202.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136083227,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T20:23:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "PM Christopher Luxon in studio with Mike Hosking ahead of final vote count",
+      "description": "Christopher Luxon says he wouldn’t call Vladimir Putin a friend and says the Russian President is “a killer”. After returning from the Apec summit in China,...",
+      "url": "https://www.nzherald.co.nz/nz/pm-christopher-luxon-in-studio-with-mike-hosking-ahead-of-final-vote-count/WR474S7VWVF3JGDCL7CTJ45G7Y/",
+      "imageUrl": "https://www.nzherald.co.nz/resizer/v2/4ORSDXGFA5C45GF4KIPMWXI7GE.JPG?auth=8415860c9e7e0399460e2a9a1c1dbc9594db85c8cd398fc9c608d7373f91e2c6&width=1200&height=675&quality=70&focal=331%2C638&smart=false",
+      "source": "NZ Herald",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T20:15:49Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Cop31 sends message to people impacted globally by climate change: Run for your lives",
+      "description": "Draft agreement had the fingerprints and priorities of petrostates all over it",
+      "url": "https://www.irishtimes.com/environment/climate-crisis/2026/11/22/cop31-sends-message-to-people-impacted-globally-by-climate-change-run-for-your-lives/",
+      "imageUrl": "https://www.irishtimes.com/resizer/v2/H5O6W4EENLLAXHDBFSAVLDZR3Q.jpg?smart=true&auth=ede7487b544c189463111e2fd1ec5fa313e998e67af5c6d4504725d9a800c1da&width=1200&height=630",
+      "source": "The Irish Times",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T20:07:33Z",
+      "category": "policy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Trump threatens fresh strikes on Iran after New Year if talks fail, accuses Tehran of stalling negotiations",
+      "description": "US President Donald Trump gave fresh warning to Iran that he is inclined to order fresh military strikes after the New Year if negotiations between the",
+      "url": "https://timesofindia.indiatimes.com/world/us/trump-threatens-fresh-strikes-on-iran-after-new-year-if-talks-fail-accuses-tehran-of-stalling-negotiations/articleshow/136083179.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136083188,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T20:05:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Poland says Russia allegedly twice tried to kill a Ukrainian American rapper",
+      "description": "Denmark is expected to ask the European Union this week for more decisive action stemming from the case, perhaps restricting Russian citizens from entering and traveling freely within the EU. Poland s",
+      "url": "https://www.pbs.org/newshour/world/poland-says-russia-allegedly-twice-tried-to-kill-a-ukrainian-american-rapper",
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-03T145803Z_444924507_RC2DGOAT32R7_RTRMADP_3_DENMARK-POLITICS-1024x683.jpg",
+      "source": "PBS",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T19:58:16Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Democrats Secure 258 House Seats in Historic Majority",
+      "description": "Democrats are projected to win at least 258 House seats, their largest majority since 1992, after Chuck Hubbard defeated Virginia Foxx in North Carolina.",
+      "url": "https://bsinews.id/en/democrats-historic-house-majority",
+      "imageUrl": "https://cdn.bsinews.id/media/images/2026/11/U7hVIUgjse.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "source": "bsinews.id",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T19:49:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Terrifying moment inferno rips through six hotels on holiday island in Tanzania as tourists flee for their lives",
+      "description": "THIS is the terrifying moment a massive inferno rips through six hotels on a paradise hotel island.\nDramatic footage shows tourists running for...",
+      "url": "https://www.thesun.ie/news/17956931/tanzania-hotel-inferno-tourists/",
+      "imageUrl": "https://www.thesun.ie/wp-content/uploads/sites/3/2026/11/newspress-collage-7phkane32-1795376287767.jpg?quality=90&strip=all&1795376687&w=1920&h=1080&crop=1",
+      "source": "The Irish Sun",
+      "authoritative": false,
+      "publishedAt": "2026-11-22T19:48:44Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Australian politics live: Tehan says Bowen should resign over Cop; Taylor pays tribute to ‘kind, gentle’ Meldrum",
+      "description": "Follow the day’s news live",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/23/anthony-albanese-digital-duty-of-care-labor-greens-coalition-one-nation-angus-taylor-pauline-hanson-penny-wong-ai-ntwnfb?page=with:block-6b0358178f08d5509ceb74f9",
+      "imageUrl": "https://i.guim.co.uk/img/media/a1733c8d20d91e90b3db6172e139927f1099faab/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=7272f5d34e8f1b41019b66d3819203ea",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-11-22T19:47:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

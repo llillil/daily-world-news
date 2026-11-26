@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-26",
+  "updatedAt": "2026-11-26T09:07:02.120Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Barrick International CEO meets Mali；Taiwan pitches itself as ‘middle；Rohingya refugees in Malaysia seek。本日共收录 8 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 8,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 6,
+      "conflict": 1,
+      "economy": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Barrick International CEO meets Mali PM in first visit since standoff",
+      "description": "The CEO of Barrick Mining's new international division met with Mali's prime minister on Wednesday, the government ​said, the first visit by a foreign executive of the company ‌since it resolved a maj",
+      "url": "https://www.reuters.com/world/africa/barrick-international-ceo-meets-mali-pm-first-visit-since-standoff-2026-11-25/",
+      "imageUrl": "https://www.reuters.com/resizer/v2/H6DYMP7YCZMOVFYW3EARQPZNAM.jpg?auth=5d65899f4b17975e16b46d40e9839694c288367d5092ce621ed8262024648a9a&height=1005&width=1920&quality=80&smart=true",
+      "source": "Reuters",
+      "authoritative": true,
+      "publishedAt": "2026-11-25T21:06:18Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Taiwan pitches itself as ‘middle power’ that belongs in Carney’s trade diversification push",
+      "description": "Deputy foreign minister of Asian country warns that deals with China carry risks",
+      "url": "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/",
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/FWOV2DCAWBEP5KVSEG6CN4WA2I.JPG?auth=ada02035316538a7d7b0eb0dd31724834dcb618e13cb408f30a0e9b4ff50656c&width=1200&height=800&quality=80&smart=true",
+      "source": "The Globe and Mail",
+      "authoritative": false,
+      "publishedAt": "2026-11-25T21:04:26Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Rohingya refugees in Malaysia seek more time after ICJ ruling against Myanmar",
+      "description": "Rohingya refugees in Malaysia are appealing to the government to let them stay while awaiting the implementation of a landmark international court ruling that found Myanmar responsible for genocide ag",
+      "url": "https://www.straitstimes.com/asia/se-asia/rohingya-refugees-in-malaysia-seek-more-time-after-landmark-genocide-ruling-against-myanmar",
+      "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/59434c8d97e37ea6a77d653f39f16fe6a65590a92f5d5f12d12977f9d783416d?t=og",
+      "source": "The Straits Times",
+      "authoritative": false,
+      "publishedAt": "2026-11-25T21:00:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Germany's record budget exposes a coalition on the brink",
+      "description": "The budget for 2027 has reached new highs, and pension funds, defense spending and a weak economy are increasing the pressure. At the same time, tensions are mounting within the government.",
+      "url": "https://www.dw.com/en/561-billion-and-still-not-enough-germanys-2027-budget-exposes-a-coalition-on-the-brink/a-80052664",
+      "imageUrl": "https://static.dw.com/image/80045387_6.jpg",
+      "source": "DW.com",
+      "authoritative": true,
+      "publishedAt": "2026-11-25T21:00:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Drone Threats Prompt RAF To Install Netting At Bases To Protect Aircraft: Reports",
+      "description": "The netting is being installed amid growing concerns by the U.S. and allies over the danger to parked aircraft from drones.",
+      "url": "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports",
+      "imageUrl": "https://www.twz.com/wp-content/uploads/2026/11/Netting-at-RAF-bases-spurred-by-drone-threats.jpg?w=1200",
+      "source": "TWZ",
+      "authoritative": false,
+      "publishedAt": "2026-11-25T20:47:03Z",
+      "category": "conflict",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Hotels need minimum standards to keep women safe, committee told",
+      "description": "MPs hear calls for national hotel safety standards after an outcry over a sexual assault at a Travelodge.",
+      "url": "https://www.bbc.com/news/articles/crgj3gnjeqe0o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/2b46/live/712ad4b0-e8d0-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-11-25T20:45:18Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Anesi's Story: From Surviving Child Marriage to Building a Thriving Business in Malawi",
+      "description": "As the world observes the International Day for the Elimination of Violence against Women, the Spotlight Initiative is supporting survivors in Malawi with agricultural skills and resources while encou",
+      "url": "https://unsdg.un.org/latest/stories/anesis-story-surviving-child-marriage-building-thriving-business-malawi",
+      "imageUrl": "https://unsdg.un.org/sites/default/files/2026-11/Spotlight%20Initiative%203.jpg",
+      "source": "United Nations Sustainable Development Group",
+      "authoritative": false,
+      "publishedAt": "2026-11-25T20:40:37Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "ICCAT adopts long-overdue measure to prevent shark finning in the Atlantic, but falls short to",
+      "description": "ICCAT adopts long-overdue measure to prevent shark finning in the Atlantic, but falls short to tackle overfishing of yellowfin tuna and Mediterranean swordfish",
+      "url": "https://wwf.panda.org/discover/oceans/ocean_news/?16563716/ICCAT-adopts-long-overdue-measure-to-prevent-shark-finning-in-the-Atlantic-but-falls-short-to-tackle-overfishing-of-yellowfin-tuna-and-Mediterranean-swordfish",
+      "imageUrl": "https://wwfint.awsassets.panda.org/img/blue-shark---pico-island---azores---portugal_798038.webp",
+      "source": "Panda.org",
+      "authoritative": false,
+      "publishedAt": "2026-11-25T20:33:35Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    }
+  ]
+}

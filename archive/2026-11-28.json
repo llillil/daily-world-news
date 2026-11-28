@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-28",
+  "updatedAt": "2026-11-28T08:38:42.234Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Iran’s commander says enemy should；Capsized tanker carrying 7,000 tonnes；Museveni's Clout As Mediator Tested。本日共收录 8 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 8,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "tech": 1,
+      "politics": 7
+    }
+  },
+  "articles": [
+    {
+      "title": "Iran’s commander says enemy should expect action in air and at sea",
+      "description": "DUBAI/NEW YORK - Iran’s Revolutionary Guards Aerospace Force commander Majid Mousavi said in a post on X on Friday that Iran’s enemies should expect action",
+      "url": "https://www.nation.com.pk/28-Nov-2026/iran-s-commander-says-enemy-expect-action-air-sea",
+      "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "source": "The Nation (Pakistan )",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:38:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
+      "description": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a324/live/235d3bb0-ea97-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-11-27T20:34:45Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Museveni's Clout As Mediator Tested As Somalia Opposition Looks To Uganda Ahead Of 2027 Polls",
+      "description": "President invited to Mogadishu after Entebbe talks, but analysts say Uganda no longer has leverage of 2011 Kampala Accord",
+      "url": "https://www.dawan.africa/news/musevenis-clout-as-mediator-tested-as-somalia-opposition-looks-to-uganda-ahead-of-2027-polls",
+      "imageUrl": "https://www.dawan.africa/news-image?url=https%3A%2F%2Futfs.io%2Ff%2Fv9D9ylrdiyZgFNNrnTYKZRAroG4pnSNCy2hbz0PDXd5gaI9k",
+      "source": "Dawan Africa",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:33:51Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Juba insists on national ownership as AU",
+      "description": "South Sudan’s Foreign Affairs Minister Cecilia Adut Manyok has urged international partners to respect national",
+      "url": "https://www.radiotamazuj.org/en/news/article/juba-insists-on-national-ownership-as-au-igad-un-task-force-begins",
+      "imageUrl": "https://www.radiotamazuj.org/wp-content/uploads/2026/11/foreign-minister.png",
+      "source": "Radio Tamazuj",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:31:23Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "AU Endorses Two-Phase AUSSOM Drawdown, Warns Funding Cuts Could Let Al-Shabaab Retake Towns",
+      "description": "Peace and Security Council withholds backing for post-2027 plan, calls for joint assessment and UNSOS mandate extension to Dec. 31, 2027",
+      "url": "https://www.dawan.africa/news/au-endorses-two-phase-aussom-drawdown-warns-funding-cuts-could-let-al-shabaab-retake-towns",
+      "imageUrl": "https://www.dawan.africa/news-image?url=https%3A%2F%2Futfs.io%2Ff%2Fv9D9ylrdiyZgbngxhCIFHkoCXTzP8Bn7u15rh4N6QJUYxlZm",
+      "source": "Dawan Africa",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:18:49Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "South Africa adds 3 data centres to boost missions",
+      "description": "DIRCO told South African MPs it runs data centres in Pretoria, Washington and London, is launching a travel app and has closed missions in Chicago and Sudan.",
+      "url": "https://africa.dailynewsegypt.com/south-africa-dirco-missions/",
+      "imageUrl": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/11/south-africa-dirco-missions.jpg",
+      "source": "DNE Africa",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:18:04Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Burundi opposition leader barred from national polls",
+      "description": "Burundi's electoral commission on Friday rejected an application from the country's main opposition leader to contest in the presidential polls next year.",
+      "url": "https://www.standardmedia.co.ke/africa/article/2001563218/burundi-opposition-leader-barred-from-national-polls",
+      "imageUrl": "https://cdn.standardmedia.co.ke/images/articles/thumbnails/dLojQb50bSuNWwywmnDo8Z6BxkG5Hr8Ro0e9lmCU.jpg",
+      "source": "The Standard",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:13:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Samia splits 2 ministries to boost output",
+      "description": "Tanzania cabinet changes: Samia creates an East African Cooperation ministry under Angellah Kairuki and splits livestock from fisheries, with new fishing rules.",
+      "url": "https://africa.dailynewsegypt.com/tanzania-cabinet-changes/",
+      "imageUrl": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/11/tanzania-cabinet-changes.jpg",
+      "source": "DNE Africa",
+      "authoritative": false,
+      "publishedAt": "2026-11-27T20:11:43Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    }
+  ]
+}

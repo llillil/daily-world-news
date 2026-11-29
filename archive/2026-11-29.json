@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T08:15:15.186Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Eight countries urge Palestinian Authority；Earthquake shatters windows at Los；Music & the Spoken Word:。本日共收录 7 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 7,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 4,
+      "tech": 2,
+      "disaster": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+      "description": "In October, Abbas postponed legislative elections, which were due on November 28, to September 11, 2027, and called a presidential poll for the same date citing Israeli measures and security.",
+      "url": "https://www.jpost.com/middle-east/article-916397",
+      "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/738102",
+      "source": "The Jerusalem Post",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T20:14:15Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Earthquake shatters windows at Los Angeles airport",
+      "description": "The magnitude 5.0 quake is believed to have been the largest to hit the area in 12 years",
+      "url": "https://www.telegraph.co.uk/world-news/2026/11/28/earthquake-shatters-windows-at-los-angeles-airport/",
+      "imageUrl": "https://www.telegraph.co.uk/content/dam/world-news/2026/11/28/TELEMMGLPICT000513309559_17958959845940_trans_NvBQzQNjv4BqGUE7eBilkVgd-xg-71U77GQnZJIETfWB_fUbKb77n0w.jpeg?impolicy=OG-Standard",
+      "source": "The Telegraph",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T20:06:00Z",
+      "category": "tech",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Music & the Spoken Word: ‘Jesus bids us shine’",
+      "description": "A small light can still be influential, observes Derrick Porter in this week’s “Music & the Spoken Word” with The Tabernacle Choir at Temple Square.",
+      "url": "https://www.thechurchnews.com/living-faith/2026/11/28/music-and-the-spoken-word-tabernacle-choir-jesus-bids-us-shine-light-the-world/",
+      "imageUrl": "https://www.thechurchnews.com/resizer/v2/UUTTCUTBBVAHNCNRWDDRWJTEEA.jpeg?focal=2209%2C803&auth=061cf3089b85194f014535cd1603fde5038eaa7779244e372ca0e7f646b1a962&width=630&height=331",
+      "source": "Church News",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T20:00:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Demonstrators in Austria, France and Italy rally to end violence against women",
+      "description": "The demonstrations come amid renewed calls for stronger measures to tackle gender-based violence, prevent femicides and address the root causes of abuse.",
+      "url": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
+      "imageUrl": "https://images.euronews.com/articles/stories/10/01/27/02/1200x675_cmsv2_6d229612-d36c-5feb-82f3-cf5d43c5e676-10012702.jpg",
+      "source": "Euronews.com",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T19:59:13Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Magnitude 5 earthquake hits Los Angeles area",
+      "description": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "imageUrl": "https://i.guim.co.uk/img/media/39160b0d2f12e4c4ba134bb0a041f0c388509e69/639_0_4475_3580/master/4475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=abea62097dfccd0e939420ef5796fbfa",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-11-28T19:50:00Z",
+      "category": "disaster",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Cockroaches, rodents, and expired products: what inspectors found in the kitchens of Riga's kebab shops",
+      "description": "## What was found in the kitchens?",
+      "url": "https://news.inbox.lv/1511rg0-cockroaches-rodents-and-expired-products-what-inspectors-found-in-the-kitchens-of-riga-s-kebab-shops?language=en",
+      "imageUrl": "https://news.inbox.eu/w/img/7e/30/7e3072f380f85d25bd.webp",
+      "source": "Inbox.lv",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T19:48:31Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Historic South Sudan voter registration prompts pride and scepticism",
+      "description": "Registration tents in the capital Juba were packed on Saturday for what was supposed to be the last day of voter sign-ups, having been quiet earlier in the week.",
+      "url": "https://www.standardmedia.co.ke/africa/article/2001563276/historic-south-sudan-voter-registration-prompts-pride-and-scepticism",
+      "imageUrl": "https://cdn.standardmedia.co.ke/images/articles/thumbnails/LBh82eCHWT59AQmzmM6OGsvzHyJ5To8kdnuxtYzE.jpg",
+      "source": "The Standard",
+      "authoritative": false,
+      "publishedAt": "2026-11-28T19:33:43Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    }
+  ]
+}

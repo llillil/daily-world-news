@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T09:23:11.700Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Budget Direct Celebrates Top Dogs；Police arrest 2 suspects wanted；US tariffs: road ahead for。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 1,
+      "politics": 7,
+      "economy": 1,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Budget Direct Celebrates Top Dogs At The Dogie Awards And Fetches Pet Insurance Double-Win",
+      "description": "BRISBANE, Australia, Nov. 30, 2026 /PRNewswire/ -- Budget Direct, major sponsor of The Dogie Awards, is celebrating the four-legged champions of the red carpet while marking its own achievement as the",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/budget-direct-celebrates-top-dogs-at-the-dogie-awards-and-fetches-pet-insurance-double-win/2479683",
+      "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1328962.jpg",
+      "source": "The Manila Times",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:22:58Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Police arrest 2 suspects wanted in fatal shooting, 1 also suspect in 2nd killing",
+      "description": "Two suspects wanted in connection with a fatal shooting earlier this month were arrested Sunday after Peel police stopped a car in Mississauga, Ont., leaving one suspect in hospital with serious injur",
+      "url": "https://www.cbc.ca/news/canada/toronto/police-arrest-final-suspect-shootings-toronto-9.7441128",
+      "imageUrl": "https://i.cbc.ca/ais/913e59e9-2904-470a-8619-95552274de3a,1795981942865/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+      "source": "CBC",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:22:37Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "US tariffs: road ahead for Pakistan",
+      "description": "The Express Tribune says proposed US tariffs could reshape competition for exporters from Pakistan and other Asian economies, although the rates are not final. The measu...",
+      "url": "https://www.investify.pk/news/100000163212/us-tariffs-road-ahead-for-pakistan",
+      "imageUrl": "https://i.tribune.com.pk/media/images/us-pa1795987618-0/us-pa1795987618-0.jpg",
+      "source": "Investify",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:21:51Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Spanish Popular Party declares victory in general election",
+      "description": "Spain's conservative and far-right parties have ousted Prime Minister Pedro Sánchez's socialists.",
+      "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/4bbd7a92bb6868eb7cabd7a03ea5cd94?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-11-29T21:21:39Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+      "description": "Conservative People’s party and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco",
+      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "imageUrl": "https://i.guim.co.uk/img/media/f8e5f376ba2de951c645c78dbd9b006f646982a1/55_0_4988_3991/master/4988.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3cea6899f5302bf174bf0c02da9f22b",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-11-29T21:21:00Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz",
+      "description": "IRGC says tanker was trying to pass undetected along a route it described as ‘unsafe and illegal’ | Anadolu",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383",
+      "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_bdd904ad03b6bea6da60ce90f007cadc.jpg",
+      "source": "Anadolu Ajansı",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:18:44Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Polls close in Spain snap election dominated by housing concerns, possible far-right gains",
+      "description": "Spaniards voted Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain's dictatorship ended mo",
+      "url": "https://www.cbc.ca/news/world/spain-election-housing-9.7441027",
+      "imageUrl": "https://i.cbc.ca/ais/5f3395fd-225a-4bdc-b8a3-9d0141c94ee5,1795985535039/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C5000%2C2812%29%3BResize%3D620",
+      "source": "CBC",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:16:13Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "description": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-11-29T21:14:42Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Israel is not Jordan's shock absorber",
+      "description": "Shortages in Jordan stem from a tripled population, refugees and mismanagement, not from Israel. Opinion.",
+      "url": "https://www.israelnationalnews.com/news/437411",
+      "imageUrl": "https://2.a7.org/files/pictures/000/1109549.jpg",
+      "source": "Israel National News",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:04:00Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "New cancer drug exists, but can patients afford it?",
+      "description": "A new cancer medicine can offer hope to patients, but that hope may remain out of reach when treatment is too expensive or unavailable at the health facility where they seek care.",
+      "url": "https://www.standardmedia.co.ke/health/health-science/article/2001563309/new-cancer-drug-exists-but-can-patients-afford-it",
+      "imageUrl": "https://cdn.standardmedia.co.ke/images/articles/thumbnails/KTVV6i6j5UnA98rPurgq7etkiXGZlnuugr12lBJz.jpg",
+      "source": "The Standard",
+      "authoritative": false,
+      "publishedAt": "2026-11-29T21:00:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    }
+  ]
+}

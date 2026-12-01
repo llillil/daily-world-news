@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T16:57:51.016Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：‘Whoa!’ Melania Trump wows with；Ukrainian strikes on Russian military；Greece Ranks Last in EU。本日共收录 8 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 8,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "policy": 1,
+      "conflict": 2,
+      "politics": 4,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "‘Whoa!’ Melania Trump wows with a hologram Christmas tree",
+      "description": "Amid 8800 faux icicles, 2500 candles and a miniature queen bee wearing a crown, the piece de resistance of the first lady’s White House decorations is a glittering high-tech tree.",
+      "url": "https://www.theage.com.au/world/north-america/whoa-melania-trump-wows-with-a-hologram-christmas-tree-20261201-p61iqc.html",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.1886%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_5/t_crop_custom/q_86%2Cf_auto/fdb043a301a037d0d33066a39a1f96c53f099658",
+      "source": "The Age",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:45:00Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Ukrainian strikes on Russian military targets at Libya's Benghazi port bring Iran into alignment with North African nation",
+      "description": "Iran has condemned Ukraines military operation against Russian vessels at Libyas Benghazi port, backing Tripolis objections to the incident and its call for international action as the Russia-Ukraine ",
+      "url": "https://africa.businessinsider.com/local/markets/ukrainian-strikes-on-russian-military-targets-at-libyas-benghazi-port-bring-iran-into/v7fjp8f",
+      "imageUrl": "https://ocdn.eu/pulscms-transforms/1/EW-ktkpTURBXy85YjhjM2M0MDRiOTI4ZTA2MGZiZGIxYjJhMDkzYzQ5OS5qcGeSlQMAAM0FUM0C_ZMFzQSwzQJ2",
+      "source": "Business Insider Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:41:12Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Greece Ranks Last in EU for Wage Purchasing Power",
+      "description": "Average annual gross earnings in Greece stand at €18,772, less than half the EU average. Many workers say they would need at least €1,500 a month to feel financially comfortable.",
+      "url": "https://www.tovima.com/society/greece-ranks-last-in-eu-for-wage-purchasing-power/",
+      "imageUrl": "https://www.tovima.com/wp-content/uploads/2026/11/30/shutterstock_2734892841-ogimage.jpg",
+      "source": "tovima.com",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:36:28Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "GPS Interference Map Shows Belarus, Latvia and Estonia With Degraded GPS Across 100% of Observed Airspace",
+      "description": "Persistent navigation degradation across Baltic and Black Sea airspace adds a recurring operational constraint for business aviation routings through the region, where reliance on satellite-based navi",
+      "url": "https://avi-go.com/news/articles/62eaa076a9bdc2d67e0726a201b6cae2",
+      "imageUrl": "https://avi-go.com/images/logo/share_icon.png",
+      "source": "Avi-Go",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:36:24Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Sikh Man, 64, Beaten, Choked For 13 Minutes In Dallas Gas Station Attack",
+      "description": "The arrest affidavit showed the assault lasted 13 minutes, and Sanchez was still on top of Singh when the police arrived.",
+      "url": "https://www.ndtv.com/world-news/sukhjinder-singh-assault-sikh-man-64-beaten-choked-for-13-minutes-in-dallas-gas-station-attack-12399803",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/wkhckryfn_sikh-man-assaulted-us_625x300_01_December_26.jpeg",
+      "source": "NDTV",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:36:03Z",
+      "category": "conflict",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
+      "description": "It comes less than two weeks after the Trump-Xi-Putin summit and ahead of an expected US-China meeting at the G20, as Beijing and Pyongyang seek to advance their interests, analysts say.",
+      "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--908-rX1c--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/01/2026-11-30t213823z_658158370_rc2lyoawh3uh_rtrmadp_3_china-northkorea.jpg?itok=j9hypenG",
+      "source": "CNA",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:33:35Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Malaysia’s RM235m MySiren warning system funded by telcos, not taxpayers, says Fahmi",
+      "description": "KUALA LUMPUR, Dec 1 — The RM235 million National Early Warning System (MySiren) project is fully funded through the Universal Service Provision (USP) Fund, comprising...",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/01/malaysias-rm235m-mysiren-warning-system-funded-by-telcos-not-taxpayers-says-fahmi/245491",
+      "imageUrl": "https://www.malaymail.com/malaymail/uploads/images/2026/12/01/377290.webp",
+      "source": "Malay Mail",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:30:05Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Christmas Around the World transforms MSI into a forest celebrating every tradition under one roof",
+      "description": "The Griffin Museum of Science and Industry is preparing to host its 84th annual Christmas Around the World and Holidays of Light exhibition, featuring decorated trees representing over 50 countries an",
+      "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/christmas-around-world-transforms-msi-042814082.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/74c951dc89106982987d2c55261a5d83e05f44ba8cd50086686157abd5be2b17/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwgn_chicago_articles_646%2Fdaa84f8ae7d068bc1fc93b9c327b7a1e.jpg",
+      "source": "Yahoo",
+      "authoritative": false,
+      "publishedAt": "2026-12-01T04:28:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

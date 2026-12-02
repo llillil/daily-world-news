@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T22:20:14.554Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Five destinations seeing a surge；Jana Wibawa: RM25.3m were political；US considers new Arctic strategy。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 6,
+      "policy": 1,
+      "tech": 1,
+      "disaster": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Five destinations seeing a surge in luxury travel bookings for 2027",
+      "description": "South Africa, Zimbabwe, Rwanda, Argentina and Chile are seeing growing demand among luxury travellers for 2027, according to new booking data.",
+      "url": "https://www.getaway.co.za/travel-news/five-destinations-seeing-a-surge-in-luxury-travel-bookings-for-2027/",
+      "imageUrl": "https://www.getaway.co.za/wp-content/uploads/2026/12/gettyimages-2158268439-170667a.webp",
+      "source": "Getaway Magazine",
+      "authoritative": false,
+      "publishedAt": "2026-12-02T10:19:34Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Jana Wibawa: RM25.3m were political donations, not bribes - defence",
+      "description": "Counsel says funds channelled via traceable banking records, among others.",
+      "url": "https://www.malaysiakini.com/news/890357-jana-wibawa-rm253m-were-political-donations-not-bribes-defence",
+      "imageUrl": "https://s.malaysiakini.com/i/kgeJO3T8YMIfWpa2ufdb-R_oM5Q=/1200x0/filters:strip_exif()/file/attachments/orphans/muhyiddin1_521848.jpg",
+      "source": "Malaysiakini",
+      "authoritative": false,
+      "publishedAt": "2026-12-02T10:19:00Z",
+      "category": "policy",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "US considers new Arctic strategy to push allies to boost spending",
+      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-02T10:18:44Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Archaeologist claims she may have found Alexander the Great’s final resting place",
+      "description": "Remains of ancient building’s foundation stones indicate that the site served an important role",
+      "url": "https://www.independent.co.uk/news/science/archaeology/alexander-the-great-tomb-b3095231.html",
+      "imageUrl": "https://static.independent.co.uk/2026/12/02/9/00/Remains-of-ancient-building-that-may-hold-tomb-of-Alexander-the-Great.jpeg?trim=60,2,48,0&width=1200&height=800&crop=1200:800",
+      "source": "The Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-02T10:18:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+      "description": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ff2a00d955-1796207264.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-02T10:16:44Z",
+      "category": "disaster",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "The Foya 'Presidential Villa' scandal: The unanswered $10 million question",
+      "description": "Photos depicting a lavish $10 million building in Foya, Lofa County, have sparked national controversy.",
+      "url": "https://dubawa.org/the-foya-presidential-villa-scandal-the-unanswered-10-million-question/",
+      "imageUrl": "https://i0.wp.com/dubawa.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-11.10.13-AM.png",
+      "source": "Dubawa",
+      "authoritative": false,
+      "publishedAt": "2026-12-02T10:13:37Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://sg.news.yahoo.com/several-injured-fire-central-african-101238320.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/a8449e984fe208425b28be35248a4d11b7288da5604233a8ca42103d73db496c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Feb37f962fc3fc18e6d0a7f4093a96b4d.jpg_up.jpg",
+      "source": "Yahoo News Singapore",
+      "authoritative": false,
+      "publishedAt": "2026-12-02T10:12:38Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Several injured in fire at Central African Republic building housing migrants",
+      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://www.bbc.com/news/articles/cme8766k31l5o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-02T10:12:34Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "US deportations: Several injured in fire at Central African Republic building housing migrants",
+      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-02T10:12:34Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

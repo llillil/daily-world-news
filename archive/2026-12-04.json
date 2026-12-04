@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T01:40:42.795Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦地区冲突领域，共有 1 条紧急事件需要关注。热点议题包括：Russian strike on Kyiv shopping；Russia threatens Poland over proposal；Switzerland Announces 8,500 Work Permit。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 1,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 4,
+      "politics": 4,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Russian strike on Kyiv shopping centre kills four, after days of deadly attacks",
+      "description": "A missile hits the roof of a shopping centre in Obolon, in northern Kyiv, damaging the building and setting it on fire, mayor Vitali Klitschko said, with 20 people taken for treatment in the city's ho",
+      "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/f447becfc51604a88007475f52047962?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=517&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-03T13:30:09Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": true
+    },
+    {
+      "title": "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+      "description": "“This would be a highly confrontational move,” says Kremlin spokesperson.",
+      "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/",
+      "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/03/GettyImages-2262664177-scaled.jpg",
+      "source": "POLITICO.eu",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:40:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Switzerland Announces 8,500 Work Permit Slots for Foreigners in 2027",
+      "description": "Switzerland has announced 8,500 work permits for foreign nationals in 2027. Find out how the allocation is structured and what it means for foreigners.",
+      "url": "https://www.legit.ng/world/1744658-switzerland-announces-8500-work-permit-slots-foreigners-2027/",
+      "imageUrl": "https://cdn.legit.ng/images/1200x675/0c56577e515da438.jpeg?v=1",
+      "source": "Legit News",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:38:31Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Trump: We Can End the War with Iran Very Quickly.",
+      "description": "US President Donald Trump confirmed that he was able to put an end to and prevent the outbreak of eight wars, pointing out that the coming was the greatest. Tramp said: \"We hit Iran hard by imposing t",
+      "url": "https://ground.news/article/tramp-we-strike-iran-with-the-strongest-naval-blockade-in-history-without-the-need-to-use-significant-military-force",
+      "imageUrl": "data:image/svg+xml,path { fill: %23262626 } @media (prefers-color-scheme: dark) { path { fill: %23EEEFE9 } }",
+      "source": "Ground News",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:36:58Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Ghana moves to secure release of 73 citizens detained in North Africa's key migration hub, including four association leaders",
+      "description": "Ghana has begun diplomatic negotiations with Libya to secure the release of 73 of its citizens held in detention centres across the North African country, highlighting the challenges facing African mi",
+      "url": "https://africa.businessinsider.com/local/lifestyle/ghana-moves-to-secure-release-of-73-citizens-detained-in-north-africas-key-migration/c9jpeze",
+      "imageUrl": "https://ocdn.eu/pulscms-transforms/1/TT3ktkpTURBXy9mZTI2MWRkNzgwMTIwMGYwNDY2ZDI1OWJhOTFhMTc3NS5qcGeSlQMAIc0EOM0CYJMFzQSwzQJ2",
+      "source": "Business Insider Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:36:44Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Sei whale rebounds, once-extinct-in-the-wild Arabian oryx edges towards recovery: IUCN",
+      "description": "Thanks to International protection, global sei whale population is estimated to have tripled since the 1970s, while more than 1,200 mature Arabian oryx now live",
+      "url": "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn",
+      "imageUrl": "https://cf-images.assettype.com/downtoearth%2F2026-12-03%2Fxljmu8zf%2FiStock-1181936670.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "source": "Down To Earth",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:35:51Z",
+      "category": "politics",
+      "region": "🇨🇳 中国",
+      "urgent": false
+    },
+    {
+      "title": "Fukui Prefecture Eyed as Next Japan-S. Korea Summit Venue",
+      "description": "A multilingual, nonprofit site with content on Japanese culture, destinations, entertainment, and more.",
+      "url": "https://www.nippon.com/en/articles/-/58378",
+      "imageUrl": "https://nippon.ismcdn.jp/mwimgs/b/5/1200wm/img_b50b927353617dda2bd05fb99ebb3dc847824.png",
+      "source": "Nippon.com",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:34:19Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Two years on: How Europeans can help Syria’s transition hold",
+      "description": "Syria has made significant progress in the two years since Assad’s fall, but economic hardship, centralised power and Israeli military action are feeding ongoin",
+      "url": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/",
+      "imageUrl": "https://ecfr.eu/wp-content/uploads/2026/12/606458132-scaled.jpg",
+      "source": "European Council on Foreign Relations",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:33:26Z",
+      "category": "conflict",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says",
+      "description": "The plant, located 1,000 kilometers (621 miles) from the front, is one of the largest oil refineries in Russia. Its processing capacity tops 16 million metric tons of oil per year, the General Staff s",
+      "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/taneco_20261203-131831.jpg",
+      "source": "The Kyiv Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-03T13:30:53Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

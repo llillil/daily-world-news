@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T08:43:49.225Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：ZAMBIA: Bishop Clement Mulenga, SDB；PACTPAN: At the Heart of；Jet drops leaflets over Havana。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "tech": 4,
+      "politics": 5,
+      "disaster": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "ZAMBIA: Bishop Clement Mulenga, SDB Launches Construction Of St. Augustine Of Hippo Cathedral",
+      "description": "Kabwe Radio Maria Media\nThe Catholic Diocese of Kabwe in Zambia has officially launched the construction of its new cathedral, to be named St. Augustine of Hippo Cathedral, in Nkrumah extension Area.\n",
+      "url": "https://communications.amecea.org/index.php/2026/12/04/zambia-bishop-clement-mulenga-sdb-launches-construction-of-st-augustine-of-hippo-cathedral/",
+      "imageUrl": "https://communications.amecea.org/wp-content/uploads/2016/05/cropped-AMECEA-LOGO-32x32.jpg",
+      "source": "AMECEA",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:41:53Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "PACTPAN: At the Heart of Priestly Maturity is a Call to Self-Transcendence, Study Explores",
+      "description": "Sr. Jecinter Antoinette Okoth, FSSA\nA priest can balance the parish books, complete a church building ahead of schedule and fill the pews every Sunday, and still leave his people no closer to God. Tha",
+      "url": "https://communications.amecea.org/index.php/2026/12/04/pactpan-at-the-heart-of-priestly-maturity-is-a-call-to-self-transcendence-study-explores/",
+      "imageUrl": "https://communications.amecea.org/wp-content/uploads/2016/05/cropped-AMECEA-LOGO-32x32.jpg",
+      "source": "AMECEA",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:41:53Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+      "description": "President Miguel Diaz-Canal decried the incident as ‘escalating aggression against Cuba’ as US denies involvement.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261104__D6FY7KG__v1__HighRes__CubaEconomyPetrol-1796401238.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-04T20:41:06Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "tralac Daily News, 4 December 2026",
+      "description": "Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026 (GOV.UK) The United Kingdom (UK) and South Africa ",
+      "url": "https://www.tralac.org/news/article/17328-tralac-daily-news-4-december-2026.html",
+      "imageUrl": "https://www.tralac.org/images/primary/17328/_thumb4/trucks-corridor-transport-ccttfa.png",
+      "source": "tralac trade law centre",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:40:38Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Sei whales rebound, swine fever ravages Indonesian pigs: IUCN",
+      "description": "International, MNA | The sei whale and the once nearly-extinct Arabian oryx are making comebacks but disease is decimating Indonesia's wild pigs, the global authority on threatened species said Thursd",
+      "url": "https://macaubusiness.com/sei-whales-rebound-swine-fever-ravages-indonesian-pigs-iucn/",
+      "imageUrl": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2025/12/opengraph-image.webp",
+      "source": "Macau Business",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:40:35Z",
+      "category": "tech",
+      "region": "🇨🇳 中国",
+      "urgent": false
+    },
+    {
+      "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
+      "description": "Dec 4 (Reuters) - Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce regional tensions, ensure freedom of maritime navigation and str",
+      "url": "https://www.al-monitor.com/originals/2026/12/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza",
+      "imageUrl": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-04T203912Z_3_LYNXMPEMB31RR_RTROPTP_3_USA-TRUMP-GULF.JPG?h=c9f93661&itok=Aa8N-SJB",
+      "source": "Al-Monitor",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:39:12Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Somalia records highest weekly cholera cases of 2026 as floods worsen outbreak, WHO warns",
+      "description": "Other infectious diseases are also spreading. Suspected diphtheria cases have increased by 45% and dengue cases by 35% over three weeks, while polio cases have...",
+      "url": "https://garoweonline.com/en/news/somalia/somalia-records-highest-weekly-cholera-cases-of-2026-as-floods-worsen-outbreak-who-warns",
+      "imageUrl": "https://www.garoweonline.com/storage/images/2026/12/m3VPhHJqEPUSKQJzoiuyvLoiSGKI5j9ljlbb8OUd.jpg",
+      "source": "Garowe Online",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:37:12Z",
+      "category": "disaster",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Stage AI Plan as Seed Capital Passes $1M",
+      "description": "Algeria's Talenteo adds six-figure seed funding to build AI into its HR and payroll platform and enter new French-speaking African markets in 2027.",
+      "url": "https://www.arageek.com/en/talenteo-sets-out-a-three-stage-ai-plan-as-seed-capital-passes-1m",
+      "imageUrl": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-04-2038-talenteo-francophone-africa.jpg",
+      "source": "أراجيك - Arageek",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:35:35Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "description": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b131a06-1796413958.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-04T20:33:22Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Captain Amarinder Singh back in Congress, promises ‘bloody good fight’ in Punjab polls",
+      "description": "NEW DELHI: Former Punjab CM Captain Amarinder Singh quit BJP and returned to Congress on Friday, more than five years after he left on a sour note",
+      "url": "https://timesofindia.indiatimes.com/india/captain-amarinder-singh-back-in-congress-promises-bloody-good-fight-in-punjab-polls/articleshow/136465271.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136465292,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-12-04T20:33:00Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    }
+  ]
+}

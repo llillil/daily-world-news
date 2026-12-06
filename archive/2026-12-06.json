@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T08:29:32.348Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：US official: China tested a；Hezbollah vows to continue protests；Air Force, DIU pick seven。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 6,
+      "tech": 1,
+      "conflict": 3
+    }
+  },
+  "articles": [
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "description": "China appears to have done something the United States has not done.\"",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+      "source": "Ars Technica",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:24:32Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "description": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations.",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+      "imageUrl": "https://images.euronews.com/articles/stories/10/02/22/49/1200x675_cmsv2_747b1709-b97c-58d2-a921-8abed8b67a74-10022249.jpg",
+      "source": "Euronews.com",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:24:09Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+      "description": "The awardees include Reaper-maker General Atomics as well as several startups, who will now “advance their candidate designs toward prototyping.\"",
+      "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+      "imageUrl": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/260909_DVIDS_reaper_taxiing_9746180-scaled-e1788962752983.jpg",
+      "source": "Breaking Defense",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:23:04Z",
+      "category": "tech",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
+      "description": "A firing squad executed Fort Hood gunman Nidal Hasan on Saturday (local time) for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.",
+      "url": "https://www.rnz.co.nz/news/world/3037696/fort-hood-gunman-nidal-hasan-executed-by-firing-squad",
+      "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--u9LV1v8c--/t_tohu-badge-facebook/f_auto/q_auto/4JEB0VW_AFP__20100409__Was3016762__v1001__HighRes__UsShootingCrime_jpg",
+      "source": "RNZ",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:22:39Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+      "description": "GoPro footage shows Hamas fighters filming combat against Israeli forces from a Gaza warehouse filled with World Central Kitchen boxes, according to the IDF.",
+      "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2025/08/gaza-hamas-aid-truck-1024.jpg",
+      "source": "Fox News",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:18:25Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Rome Restores, Reopens 2nd-Century Engineering Feat",
+      "description": "Visitors can step inside one of ancient Rome's largest reservoirs for the first time this weekend, following a major restoration of the sprawling underground structure that...",
+      "url": "https://www.newser.com/story/401117/rome-opens-ancient-reservoir-to-public-after-restoration.html",
+      "imageUrl": "https://cdn.newser.com/image/1728460-12-20261205144503.jpeg",
+      "source": "Newser",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:15:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Saudi Missile Strikes, Hormuz Attacks and Record El Nino Constrain Charter Routing Into 2027",
+      "description": "Charter routing is shifting from binary open-or-closed airspace decisions to continuous, route-by-route risk scoring, with margins thinner than any point this year across conflict zones, a closed Suda",
+      "url": "https://avi-go.com/news/articles/2350d8f82f58a40f3e834ff8752f5ff0",
+      "imageUrl": "https://avi-go.com/images/logo/share_icon.png",
+      "source": "Avi-Go",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:13:27Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+      "description": "Former U.S. Army Maj. Nidal Hasan was executed by firing squad at Fort Hood after final appeals, the first military execution since 1961.",
+      "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/7d2j8f/article71782981.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_44_39.jpg",
+      "source": "The Hindu",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:11:15Z",
+      "category": "conflict",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Safadi warns Israel’s expansionist policies threaten regional security and stability",
+      "description": "Doha, Dec. 5 (SANA) Jordanian Deputy Prime Minister and Foreign Minister Ayman Safadi warned Saturday that Israel’s expansionist policies threaten regional",
+      "url": "https://sana.sy/en/politics/2365010/",
+      "imageUrl": "https://cdn.sananews.sy/2026/12/L8GQuWGf-752c8b0c-a6ce-49da-b166-ec8564eeb3b8.png",
+      "source": "سانا",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:07:45Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Somalia’s Former President Accuses Hassan Sheikh of Undermining Dialogue and Seeking to Consolidate Power",
+      "description": "Farmajo condemns presentation of electoral and political parties amendments",
+      "url": "https://www.dawan.africa/news/somalias-former-president-accuses-hassan-sheikh-of-undermining-dialogue-and-seeking-to-consolidate-power",
+      "imageUrl": "https://www.dawan.africa/news-image?url=https%3A%2F%2Futfs.io%2Ff%2Fv9D9ylrdiyZgjMyvmxTMJ6dq2ytiOu5UhnwPm07DsKCgvlEW",
+      "source": "Dawan Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-05T20:05:35Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

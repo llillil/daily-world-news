@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T11:35:04.154Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：FAVS 2026: Canadian；INSIGHT EU MONITORING；US State Department Payment Tool。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 5,
+      "economy": 1,
+      "conflict": 3
+    }
+  },
+  "articles": [
+    {
+      "title": "FAVS 2026: Canadian-led NATO MNB-LVA contributes to armoured survivability on alliance's eastern flank",
+      "description": "The Canadian-led NATO Multinational Brigade Latvia (MNB-LVA) is contributing to building armoured survivability on the alliance's eastern flank, Janes learned at SAE...",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/favs-2026-canadian-led-nato-mnb-lva-contributes-to-armoured-survivability-on-alliances-eastern-flank",
+      "imageUrl": "https://www.janes.com/images/default-source/news-images/bsp_128027-jdw-39727.jpeg?sfvrsn=a795ee87_0",
+      "source": "Janes Defence Intelligence",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T23:24:18Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "INSIGHT EU MONITORING",
+      "description": "EU and global regulatory and policy monitoring, fact-checking, legal documents, policy positions, business, finance, digital transformation, security, sustainability.",
+      "url": "https://ieu-monitoring.com/event/agenda-highlights-of-the-eu-health-council-on-8-december-2026",
+      "imageUrl": "https://ieu-monitoring.com/wp-content/uploads//2023/11/ieu-logo-neu-150x150.png",
+      "source": "INSIGHT EU MONITORING",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T23:15:26Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report",
+      "description": "A US State Department payment tool that sends money worldwide was breached two weeks ago, NBC News reported on Monday, citing two people familiar with the incident.",
+      "url": "https://www.ndtv.com/world-news/us-state-department-payment-tool-shifts-shuts-down-after-hack-report-12431806",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/6n2nnqx9w_shifts_625x300_08_December_26.jpeg",
+      "source": "NDTV",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T23:10:23Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+      "description": "LONDON — Britain will supply Kyiv with a “significant package” of long-range cruise missiles starting next month, Prime Minister Andy Burnham said Monday as visiting Ukrainian President Volodymyr Zele",
+      "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+      "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261207-andy-burnham-Volodymyr-Zelensky-ew-600p-990e20.jpg",
+      "source": "NBC News",
+      "authoritative": true,
+      "publishedAt": "2026-12-07T23:09:47Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Croatia Joins US Drone Market Initiative With Million Dollar Deals Secured",
+      "description": "Croatia has joined the extremely demanding US drone market initiative with million dollar deals already secured.",
+      "url": "https://total-croatia-news.com/news/croatia-us-drone-market/",
+      "imageUrl": "https://total-croatia-news.com/wp-content/uploads/2026/12/PXL_280625_134851633.jpg",
+      "source": "Total Croatia",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T23:04:33Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "description": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-07T23:01:34Z",
+      "category": "conflict",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Compain, Ratuwara and Raj announced as proposed candidates for NFP",
+      "description": "Compain, Ratuwara and Raj announced as proposed candidates for NFP",
+      "url": "https://www.fijivillage.com/news/nfp-announces-3-women-as-proposed-candidates-for-next-general-election-8cd455/",
+      "imageUrl": "https://www.fijivillage.com/news_images/20261207155647_media_6b1609791dd915_22133186.jpg",
+      "source": "Fijivillage",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T23:01:33Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "description": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "url": "https://www.bbc.com/news/articles/cm36grdj5wd5o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-07T23:00:49Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Former Israeli army chief Eisenkot says his coalition can oust Netanyahu",
+      "description": "After weeks of fractious negotiations, Gadi Eisenkot, a 66-year-old former military chief, said Sunday that his coalition was prepared to form an “emergency” government, setting the stage for him to b",
+      "url": "https://www.latimes.com/world-nation/story/2026-12-07/former-israeli-army-chief-gadi-eisenkot-says-his-coalition-may-have-votes-to-oust-netanyahu",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/7d6e8bc/2147483647/strip/true/crop/4500x2363+0+319/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fb3%2F74%2Fdb0b74ce46e6bef93c8295cac150%2F2301823657.jpg",
+      "source": "Los Angeles Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-07T22:58:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

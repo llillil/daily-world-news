@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T12:16:51.384Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：In South Korea, one family；Sudanese army says it retook；UN: Africa is manufacturing its。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 5,
+      "tech": 3,
+      "economy": 1,
+      "policy": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "In South Korea, one family turns a field of cabbages into a year of kimchi",
+      "description": "The annual gathering to prepare a year’s worth of kimchi by hand is an increasingly rare ritual – which is why Kim Ok-nam’s family take such pride in it",
+      "url": "https://www.theguardian.com/world/2026/dec/09/in-south-korea-one-family-turns-a-field-of-cabbages-into-a-year-of-kimchi",
+      "imageUrl": "https://i.guim.co.uk/img/media/c2ade91e0b7c2a9861880f3e30498c89efc689fe/456_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=428c5fbff7e05c2f451d6d07411ce251",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:12:00Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Sudanese army says it retook Abu Zayma in North Kordofan - Anadolu",
+      "description": "Sudan’s army and allied forces said they retook Abu Zayma in North Kordofan after fighting the RSF, Anadolu reported.",
+      "url": "https://ua.news/en/dovkolo-svitu/sudanska-armiia-zaiavila-pro-povernennia-abu-zayimi-v-pivnichnomu-kordofani-anadolu",
+      "imageUrl": "https://cdn-cabinet.ua.news/uploads/images/sudanese_army_retakes_area_north_kordofa_1796774013584.webp",
+      "source": "UA.NEWS",
+      "authoritative": false,
+      "publishedAt": "2026-12-09T00:03:57Z",
+      "category": "tech",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "UN: Africa is manufacturing its own synthetic drugs and expanding global distribution",
+      "description": "The top U.N. official monitoring the global drug trade is warning that Africa is becoming increasingly important",
+      "url": "https://abcnews.com/US/wireStory/africa-manufacturing-synthetic-drugs-expanding-global-distribution-138768085",
+      "imageUrl": "https://i.abcnewsfe.com/a/cc2c07cf-6fa1-4a2a-b0ad-b52b9bbb0952/wirestory_8cf55e2f4a03f02a2f1f2e738d907598_16x9.jpg?w=1600",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:03:39Z",
+      "category": "economy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Watertight paper coating could replace plastic lining in takeaway cups",
+      "description": "Scientists create a bottle with the biodegradable coating that can hold liquid for almost a month without leaking",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/paper-coating-could-replace-plastic-lining-takeaway-cups",
+      "imageUrl": "https://i.guim.co.uk/img/media/6d84962f7128b839c53102620011d9aef7c07600/162_0_4288_3430/master/4288.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aeb949b8cc514d2341d45fa3bd0640d9",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:02:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "QATAR: Four years after the World Cup labour reforms still deny migrant workers justice",
+      "description": "Responding to the findings of Amnesty International’s analysis of Qatar’s latest labour reforms, four years after FIFA World Cup took place in the country, Amnesty International’s Head of Economic and",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/qatar-four-years-after-the-world-cup-labour-reforms-still-deny-migrant-workers-justice/",
+      "imageUrl": "https://www.amnesty.org/en/wp-content/uploads/2026/12/320375.jpg",
+      "source": "Amnesty International",
+      "authoritative": false,
+      "publishedAt": "2026-12-09T00:01:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
+      "description": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year",
+      "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+      "imageUrl": "https://i.guim.co.uk/img/media/240bd0ee23cdac920c8395607d3c4f2f3755289d/520_517_4146_3316/master/4146.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d3efd1228646e255c042d92dbb0ca6e8",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:01:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+      "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "url": "https://www.bbc.com/news/articles/cv8e08le9z0eo",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:00:11Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The revival of an ancient Indian cleaning product",
+      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.com/news/articles/cmx29j2918xro",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-09T00:00:08Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Puri among Asia's 3 cheapest year-end holoday destinations: Agoda",
+      "description": "Puri has emerged as one of Asia's 3 most affordable destinations for christmas and New year travel, with an average nightly room rate of INR 4300, according tp Agoda. The ranking places the odisha cos",
+      "url": "https://travel.economictimes.indiatimes.com/news/research-and-statistics/research/puri-among-asias-3-cheapest-year-end-holoday-destinations-agoda/136561119",
+      "imageUrl": "https://etimg.etb2bimg.com/thumb/msid-136561119,imgsize-168000,width-1200,height=627,overlay-ettravel,resizemode-75/research-and-statistics/research/puri-among-asias-3-cheapest-year-end-holoday-destinations-agoda.jpg",
+      "source": "ET TravelWorld",
+      "authoritative": false,
+      "publishedAt": "2026-12-08T23:57:48Z",
+      "category": "tech",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "France counts two million poor seniors, according to a parliamentary report: 'If family invites us, we say we're busy. We can't afford to give gifts'",
+      "description": "A report from the Assemblée Nationale has found that half of people aged 61 who are eligible for a welfare benefit for people with limited resources do not claim it. The authors recommend removing bar",
+      "url": "https://www.lemonde.fr/en/france/article/2026/12/09/france-counts-two-million-poor-seniors-according-to-a-parliamentary-report-if-family-invites-us-we-say-we-re-busy-we-can-t-afford-to-give-gifts_6798807_7.html",
+      "imageUrl": "https://img.lemde.fr/2026/12/07/0/0/4546/3030/1440/960/60/0/826cd9b_upload-1-ccwddhdvkyec-afp-20251220-88qp7g2-v1-highres-francesocialeconomyrecyclingchristmasemmaus.jpg",
+      "source": "Le Monde.fr",
+      "authoritative": false,
+      "publishedAt": "2026-12-08T23:56:51Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T14:59:13.649Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Shane Jones’ veiled warning to；Fastest on earth in a；A Study of Academic Track。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 4,
+      "conflict": 3,
+      "tech": 2,
+      "policy": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Shane Jones’ veiled warning to Opportunity after UN adopts fisheries resolution",
+      "description": "New Zealand First deputy leader and caretaker Fisheries Minister Shane Jones is urging the “political community” to take heed of the United Nations General...",
+      "url": "https://www.nzherald.co.nz/nz/politics/shane-jones-veiled-warning-to-opportunity-after-un-adopts-fisheries-resolution/YXUNPTGPHJB3TJ4CQXJ66PBGAE/",
+      "imageUrl": "https://www.nzherald.co.nz/resizer/v2/ARDLINCGXRBENCVI37G4CBOTRI.jpg?auth=0a1dd6d13fcc5d26e864c9b48072b6e8741fa569a318d903559bb85dd872ef12&width=1200&height=675&quality=70&focal=893%2C530&smart=false",
+      "source": "NZ Herald",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:53:22Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Fastest on earth in a race for survival: Inside the global effort to save wild cheetahs",
+      "description": "Conservationists are working hard to save cheetahs from trafficking, habitat loss and conflict with ranchers.",
+      "url": "https://www.yahoo.com/news/world/articles/fastest-earth-race-survival-inside-025249949.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/8d5e4b0be118e52edd6fcfc2601205a42190b055a5007518a655f24119250c94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkfmb_tegna_articles_970%2Fce228b29270ecbb761637c1b1a1bb70c.jpg",
+      "source": "Yahoo",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:52:00Z",
+      "category": "conflict",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "A Study of Academic Track Selection in an Ivorian Secondary School",
+      "description": "The transition to upper secondary education represents a critical juncture where students must make decisive choices about their academic and professional futures. In Côte d’Ivoire, despite the instit",
+      "url": "https://scirp.org/journal/paperinformation?paperid=155993",
+      "imageUrl": "https://file.scirp.org/image/ns2016062316020293.jpg",
+      "source": "SCIRP Open Access",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:51:38Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme reg",
+      "description": "A secret email obtained by The New York Times reveals that Adm. Brad Cooper warned 13 days before the war that a popular uprising was the least likely outcome and urged Washington to seek a deal with ",
+      "url": "https://www.ynetnews.com/article/hj4p11qpg7l",
+      "imageUrl": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/SkKi9KDlQg/SkKi9KDlQg_0_0_850_479_0_large.jpg",
+      "source": "Ynetnews",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:51:23Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Cyprus has the EU's highest caesarean section rate - Cyprus Mail",
+      "description": "Cyprus recorded the EU's highest caesarean section rate, at 628.9 per 1,000 live births, according to Eurostat data.",
+      "url": "https://ua.news/en/dovkolo-svitu/kipr-maie-naivishchii-u-es-riven-kesarevikh-roztiniv-cyprus-mail",
+      "imageUrl": "https://cdn-cabinet.ua.news/uploads/images/cyprus_highest_eu_rate_caesarean_section_1796870275706.webp",
+      "source": "UA.NEWS",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:50:41Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Muni Network Principles of Collaboration",
+      "description": "The Muni Network principles call for public spheres that serve as alternatives to monopolistic platform algorithms and monetized surveillance that currently dominate over the digital information space",
+      "url": "https://www.rappler.com/about/special-projects/muni-network-principles-collaboration/",
+      "imageUrl": "https://www.rappler.com/tachyon/2026/12/muni-carousel.jpg",
+      "source": "Rappler",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:45:41Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Woolworths cyber attack: NZ online sales losses could surpass $3.8m a day as rival Foodstuffs reports uptick",
+      "description": "Supermarket company Foodstuffs has confirmed an uptick in online shopping and quick-commerce orders over the past day as rival Woolworths’ online operations...",
+      "url": "https://www.nzherald.co.nz/business/companies/retail/woolworths-cyber-attack-nz-online-losses-could-surpass-38m-a-day-as-rival-foodstuffs-reports-uptick/premium/2EIQ2IULFJAK7JOV6CS6RLRQMA/",
+      "imageUrl": "https://www.nzherald.co.nz/resizer/v2/B65FJJB33BDN7AIOEGX7WXZCZU.jpg?auth=c02cd6ca40f610f71c138dda8beb2d10ae72125099f4f093d5bc6bcaba8b38b0&width=1200&height=675&quality=70&focal=1070%2C682&smart=false",
+      "source": "NZ Herald",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:44:43Z",
+      "category": "conflict",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Max Barney Jamieson faces sentencing for manslaughter in Canberra",
+      "description": "Max Barney Jamieson pleaded guilty to manslaughter after a woman he injected with heroin died. The ACT Supreme Court reserved its sentencing decision.",
+      "url": "https://www.canberratimes.com.au/story/9406462/max-barney-jamieson-faces-sentencing-for-manslaughter-in-canberra/",
+      "imageUrl": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/168477620/93a27773-496f-4f21-9d7b-1a8e61429076.JPG/r0_1049_4108_3206_w1200_h630_fmax.jpg",
+      "source": "The Canberra Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:42:49Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "COP31: Talks Conclude Without An Overarching Agreement",
+      "description": "COP31 concluded in Antalya on November 22, following two days of extended negotiations, without agreement on the proposed Antalya Pact. Deep divisions over…",
+      "url": "https://www.legal500.com/intelligence/ethiopia/environment/cop31-talks-conclude-without-an-overarching-agreement",
+      "imageUrl": "https://www.legal500.com/intelligence-og-16x9.png",
+      "source": "Legal 500",
+      "authoritative": false,
+      "publishedAt": "2026-12-10T02:34:19Z",
+      "category": "policy",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
+      "description": "Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+      "imageUrl": "https://i.guim.co.uk/img/media/397f3fbd9a5eafda5dc75ddd47da2b28e750f7f0/540_0_5419_4335/master/5419.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=89e148db8d4adf3dec28dd1bd808ad9c",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-10T02:30:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

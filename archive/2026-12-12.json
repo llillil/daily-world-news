@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T15:17:39.583Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：DIWA Demands Justice Over Killings；UK to Bar Putin From；Syria and Indonesia Expand Sovereign。本日共收录 8 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 8,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "conflict": 2,
+      "politics": 6
+    }
+  },
+  "articles": [
+    {
+      "title": "DIWA Demands Justice Over Killings of Girls with Disabilities in Malawi and Lesotho",
+      "description": "LILONGWE, Malawi — Disabled Women in Africa (DIWA) has called for urgent investigations and prosecution of those responsible for the killings of two girls with disabilities in Malawi and Lesotho, warn",
+      "url": "https://africabrief.substack.com/p/diwa-demands-justice-over-killings",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!1RrN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2de8de83-f5d3-4f42-8e7d-44c5fc0431cb_714x624.jpeg",
+      "source": "AfricaBrief",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T03:16:12Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "UK to Bar Putin From 2027 G20 Summit Over Ukraine War",
+      "description": "London sees Russia’s participation as an opportunity to deliver ‘hard truths’ to Moscow and keep the door open to peace negotiations.",
+      "url": "https://www.kyivpost.com/post/92770",
+      "imageUrl": "https://static.kyivpost.com/storage/2026/10/15/542f607502f94ea90d474821a560f68c.jpg?w=1200&q=90&f=jpg",
+      "source": "Kyiv Post",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T03:14:43Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Syria and Indonesia Expand Sovereign Wealth Fund Power",
+      "description": "Syria's Abraham Succarieh oversees assets worth up to $76 billion as Indonesia's Danantara pursues major investments in strategic industries.",
+      "url": "https://www.suaralandak.co.id/en/syria-indonesia-sovereign-funds",
+      "imageUrl": "https://cdn.suaralandak.co.id/media/images/2026/12/1TzX8sLpOO.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "source": "www.suaralandak.co.id",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T03:04:16Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Newly restored Sultan Abdul Samad Building to light up KL’s 2027 countdown",
+      "description": "Merdeka Square hosts Tourism Malaysia’s free 5-day New Year Festival 2027 (Dec 30–Jan 3), offering projection mapping, fireworks and hot air balloons.",
+      "url": "https://cj.my/163642/newly-restored-sultan-abdul-samad-building-to-light-up-kls-2027-countdown/",
+      "imageUrl": "https://cj.my/wp-content/uploads/2026/12/merdeka-square-hosts-5-day-new-year-festival-2027.jpg",
+      "source": "Citizens Journal Malaysia",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T03:03:58Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Le Pen doesn’t want to speak English. Will she have a choice?",
+      "description": "The far-right front-runner’s refusal to learn English draws on an old French tradition. Diplomats are divided over what it would cost Paris.",
+      "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/",
+      "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/11/GettyImages-2307212468-scaled.jpg",
+      "source": "POLITICO.eu",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T03:00:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "UN postpones straw poll for new chief amid division over candidates",
+      "description": "UNITED NATIONS: The UN Security Council has postponed its 11th informal straw poll to select the next secretary...",
+      "url": "https://www.dawn.com/news/2050687/un-postpones-straw-poll-for-new-chief-amid-division-over-candidates",
+      "imageUrl": "https://www.dawn.com/_img/social-default.jpg",
+      "source": "Dawn",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T02:58:05Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+      "description": "Zelenskyy welcomes truce as an opportunity to ‘stop the war’, adding details will be worked out as quickly as possible. What we know on day 1,753",
+      "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+      "imageUrl": "https://i.guim.co.uk/img/media/6c6a95a3318d909afc6ab3653437cba07c1e1d4e/865_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6e5a232b469cff513506dc470b7fa75",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-12T02:56:00Z",
+      "category": "conflict",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
+      "description": "Costa Rica's Nicoya Peninsula could be losing its blue zone status as processed foods and sedentary lifestyles fuel obesity, type 2 diabetes and high blood pressure in younger residents.",
+      "url": "https://www.foxnews.com/health/world-famous-blue-zone-may-be-vanishing-researchers-blame-3-changes",
+      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blue-zone-women-1.jpg",
+      "source": "Fox News",
+      "authoritative": false,
+      "publishedAt": "2026-12-12T02:51:23Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

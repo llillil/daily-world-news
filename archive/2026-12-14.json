@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T15:12:03.368Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：How digital reform is reshaping；Earthquake in northwest China kills；Woolworths cyber attack forces manual。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 4,
+      "disaster": 2,
+      "conflict": 2,
+      "economy": 1,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "How digital reform is reshaping social governance in China",
+      "description": "Using the idea of an octopus to govern a city might sound bizarre. But Hangzhou, dubbed China's \"digital capital,\" has done exactly that.Drawing inspiration from the octopus – smart, flexible and self",
+      "url": "https://news.cgtn.com/news/2026-12-14/How-digital-reform-is-reshaping-social-governance-in-China-1SRv79lv3Py/p.html",
+      "imageUrl": "https://video.cgtn.com/news/2026-12-14/How-digital-reform-is-reshaping-social-governance-in-China-1SRv79lv3Py/video/wu_1k9p69dpvqok1ek71fbfce610ps4di/wu_1k9p69dpvqok1ek71fbfce610ps4di-1280.jpg",
+      "source": "CGTN",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T03:07:02Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 39",
+      "description": "The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1f671e-1797220126.jpg?resize=1200%2C675",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-14T03:02:31Z",
+      "category": "disaster",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Woolworths cyber attack forces manual orders and invoice payments in NZ",
+      "description": "Woolworths NZ’s electronic warehouse and ordering systems remain crippled as it continues battling a cyber attack , forcing the supermarket to use email,...",
+      "url": "https://www.nzherald.co.nz/business/companies/retail/woolworths-cyber-attack-forces-manual-orders-and-invoice-payments-in-nz/premium/BJHRAOT2QRH5FGKDXD52HHCKOU/",
+      "imageUrl": "https://www.nzherald.co.nz/resizer/v2/B65FJJB33BDN7AIOEGX7WXZCZU.jpg?auth=c02cd6ca40f610f71c138dda8beb2d10ae72125099f4f093d5bc6bcaba8b38b0&width=1200&height=675&quality=70&focal=803%2C679&smart=false",
+      "source": "NZ Herald",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T03:01:37Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Islam Was a Pioneer of Scientific Discovery: It Lost Its Golden Age to Religious Orthodoxy",
+      "description": "Between the eighth and thirteenth centuries, the Islamic world stood among the premier  centers of scientific discovery and intellectual innovation. Read.",
+      "url": "https://borkena.com/islam-was-a-pioneer-of-scientific-discovery-it-lost-its-golden-age-to-religious-orthodoxy/",
+      "imageUrl": "https://borkena.com/wp-content/uploads/2026/12/Yonas-Biru-_-religion-_-Ethiopia.webp",
+      "source": "Borkena",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T03:00:17Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Shut out and shuttered: inside Gauteng’s shadow schools",
+      "description": "Many immigrant families rely on unregistered independent schools",
+      "url": "https://groundup.org.za/article/shut-out-and-shuttered-inside-gautengs-shadow-schools/",
+      "imageUrl": "https://groundup.org.za/media/_versions/images/photographers/leon_sadiki/2.sean-parallel-schools_extra_large.jpg",
+      "source": "GroundUp",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T03:00:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "New Zealand woman reportedly killed in US hostage standoff",
+      "description": "A New Zealand woman is understood to have died in San Francisco.",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3209937/new-zealand-woman-reportedly-killed-in-us-hostage-standoff",
+      "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--G4dKkogP--/t_tohu-badge-facebook/f_auto/q_auto/4JDMO58_sue_jpg",
+      "source": "RNZ",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T02:59:21Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "What to expect from this week's G20 summit",
+      "description": "Thhis week's G20 summit will be shaped by US-China trade talks, Ukraine diplomacy, possible tariff deals and growing alarm over AI threats.",
+      "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--3v2vzOoC--/c_crop,h_449,w_799,x_1,y_42/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-13T145135Z_3_LYNXNPEMBC05S_RTROPTP_3_G20-SUMMIT.JPG?itok=WGYzgiec",
+      "source": "CNA",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T02:57:00Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Akobi Folarin, accomplices jailed 68 years over UK shooting",
+      "description": "Akobi Folarin and three accomplices were jailed a combined 68 years at Wolverhampton Crown Court over the shooting of a 19-year-old in Smethwick, England.",
+      "url": "https://punchng.com/uk-based-nigerian-accomplices-jailed-68-years-for-teens-shooting/",
+      "imageUrl": "https://cdn.punchng.com/wp-content/uploads/2026/12/13231933/Screenshot-2026-12-13-231905_1797200373-562x630.webp",
+      "source": "Punch Newspapers",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T02:55:33Z",
+      "category": "tech",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Penang and Bali convention bureaus forge regional alliance",
+      "description": "TTGmice is dedicated to delivering pertinent insights on Asia-Pacific�s MICE developments. Its award-winning editorials and intelligence analysis makes this leading business resource a key read by MIC",
+      "url": "https://www.ttgmice.com/2026/12/14/penang-and-bali-convention-bureaus-forge-regional-alliance/",
+      "imageUrl": "https://ttgmice.2017.ttgasia.com/wp-content/uploads/sites/3/2026/12/PCEB-x-BaliCEB-MOU-Signing-83_640.jpg",
+      "source": "TTGmice",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T02:53:10Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Powerful quake in northwest China kills dozens, state media report",
+      "description": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 37 people and injuring 88 others, according to state media.",
+      "url": "https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279",
+      "imageUrl": "https://i.cbc.ca/ais/024f0977-1992-46d3-a34d-b9e96f47377c,1797216542651/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C401%2C810%2C455%29%3BResize%3D620",
+      "source": "CBC",
+      "authoritative": false,
+      "publishedAt": "2026-12-14T02:52:49Z",
+      "category": "disaster",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    }
+  ]
+}

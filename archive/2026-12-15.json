@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T19:58:34.258Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Ethiopia climbs to 16th on；Chez Gado Gado reopening: Popular；UK police officer sacked for。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 8,
+      "tech": 2
+    }
+  },
+  "articles": [
+    {
+      "title": "Ethiopia climbs to 16th on Africa’s visa openness ranking as continental visa-free travel hits record high",
+      "description": "Betegbar Yaregal #EBR_News Dec 15, 2026 Ethiopia has secured 16th place in the 2026 Africa Visa Openness Index, edging up its score as visa-free travel acros...",
+      "url": "https://ethiopianbusinessreview.net/ethiopia-climbs-to-16th-on-africas-visa-openness-ranking-as-continental-visa-free-travel-hits-record-high/",
+      "imageUrl": "https://ethiopianbusinessreview.net/wp-content/uploads/2019/09/cropped-1500x500-32x32.jpg",
+      "source": "Ethiopian Business Review",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:56:25Z",
+      "category": "politics",
+      "region": "🇬🇧 英国",
+      "urgent": false
+    },
+    {
+      "title": "Chez Gado Gado reopening: Popular Bali restaurant set welcome diners back just months after devastating fire",
+      "description": "Tourists can rejoice as a popular Bali restaurant reopens its doors on Friday, after rebuilding from a devastating fire which hospitalised a WA local.",
+      "url": "https://www.perthnow.com.au/news/bali/chez-gado-gado-reopening-popular-bali-restaurant-set-welcome-diners-back-just-months-after-devastating-fire--c-23302151",
+      "imageUrl": "https://images.perthnow.com.au/publication/C-23302151/a95f5abd7ed35fa532145e99ee8d044e26e026a0-16x9-x1y0w2446h1376.jpg?imwidth=1200",
+      "source": "PerthNow",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:54:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "UK police officer sacked for telling foreigners ‘you’re guests in this country’, sparking a political row",
+      "description": "A British police officer has been fired after telling people he assumed were foreign nationals that they were \\\"guests in this country\\\" and needed to",
+      "url": "https://timesofindia.indiatimes.com/etimes/trending/uk-police-officer-sacked-for-telling-foreigners-youre-guests-in-this-country-sparking-a-political-row/articleshow/136750743.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136750844,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:54:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "url": "https://www.bbc.com/news/articles/cm2klej1zw49o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/1b3e/live/035e3970-f868-11f1-a177-cdd300155b36.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-15T07:53:41Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Sustainability highlighted at UAP Qatar’s celebration of Asean’s 59th anniversary",
+      "description": "ON Sept. 15, 2026, the United Architects of the Philippine-Qatar Chapter (UAP Qatar Chapter) partnered with the Embassy of the Republic of the Philippines in Qatar to participate in the reception comm",
+      "url": "https://www.manilatimes.net/2026/12/15/business/real-estate-and-property/sustainability-highlighted-at-uap-qatars-celebration-of-aseans-59th-anniversary/2490236",
+      "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1347991.jpg",
+      "source": "The Manila Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:50:47Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Attorney, advocate arrested in ‘R880k plot’ to free Benin national and son",
+      "description": "Lawyer, advocate arrested in R880k bribery plot to free Benin national and son from SA jail",
+      "url": "https://www.sowetan.co.za/news/2026-12-15-attorney-advocate-arrested-in-r880k-plot-to-free-benin-national-and-son/",
+      "imageUrl": "https://www.sowetan.co.za/resizer/v2/KSD65GUVLVKAFLTVADBBKFC3AE.jpg?smart=true&auth=ebcc2584ca9a82a2658a70a3acc7fed9d8895f1dfc0309fa54c904b03e4c2d8e&width=1200&height=630",
+      "source": "Sowetan",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:48:40Z",
+      "category": "tech",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "3 people accused of trying to bribe magistrate to free Benin national, son expected in court",
+      "description": "Capo Chichi is detained at Kgosi Mampuru Correctional Centre while extradition proceedings are underway.",
+      "url": "https://www.ewn.co.za/2026/12/15/3-people-accused-of-trying-to-bribe-magistrate-to-free-benin-national-son-expected-in-court",
+      "imageUrl": "https://media-cache.primedia-service.com/media/3hmks4fq/pexels-sora-shimazaki-5668473.jpg?width=1200&height=630",
+      "source": "EWN",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:47:19Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Mozambique: Hotel and accommodation occupancy reaches 79% ahead of festive season",
+      "description": "The occupancy rate at accommodation establishments across the country stands at 79%, reflecting an increase in tourist demand as the festive season approaches.",
+      "url": "https://clubofmozambique.com/news/mozambique-hotel-and-accommodation-occupancy-reaches-79-ahead-of-festive-season/",
+      "imageUrl": "https://clubofmozambique.com/wp-content/uploads/2026/12/tor.file_.jpg",
+      "source": "Club of Mozambique",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:45:28Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "2 planes collide at New York's JFK airport, incident captured on ATC audio",
+      "description": "An El Al Boeing 787 Dreamliner struck the tail of a Delta Connection CRJ-900 bound for Buffalo while the latter was being pushed back from its gate at New York's JFK Airport.",
+      "url": "https://www.indiatoday.in/world/us-news/story/new-york-jfk-airport-ground-collision-delta-connection-flight-atc-audio-3061601-2026-12-15",
+      "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/2-planes-collide-at-new-yorks-jfk-airport--incident-captured-on-atc-audio-154111884-16x9_0.jpeg?VersionId=nyX4W4bLm.xQVv41GR8CVLwdkxydyo_J",
+      "source": "India Today",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:39:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Dubai Crown Prince shares a bird's-eye glimpse of upcoming air taxi service",
+      "description": "Dubai Crown Prince Sheikh Hamdan shared a stunning aerial glimpse of the city's upcoming electric air taxi service, capturing the aircraft flying over Dubai's skyline from his private plane. The video",
+      "url": "https://www.indiatoday.in/trending-news/story/dubai-crown-prince-shares-a-birds-eye-glimpse-of-upcoming-air-taxi-service-3061583-2026-12-15",
+      "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/dubai-crown-prince-shares-a-birds-eye-glimpse-of-upcoming-air-taxi-service-153054283-16x9_0.jpg?VersionId=b2azyDxcz8jov32g71O5yf9C6cQWgmkW",
+      "source": "India Today",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T07:37:42Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    }
+  ]
+}

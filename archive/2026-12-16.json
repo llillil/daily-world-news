@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T12:01:31.122Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦前沿科技领域。热点议题包括：'Deeply missed': Kiwi woman killed；19 things we can’t wait；Volodymyr Zelenskyy says he is。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 4,
+      "tech": 5,
+      "conflict": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "'Deeply missed': Kiwi woman killed in San Francisco remembered for kindness to others",
+      "description": "The sister of a New Zealand woman killed in a hostage situation in the United States has remembered her kindness, dedication, and unwavering commitment to helping others.",
+      "url": "https://www.rnz.co.nz/news/world/3231954/deeply-missed-kiwi-woman-killed-in-san-francisco-remembered-for-kindness-to-others",
+      "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--kgUsHyLo--/t_tohu-badge-facebook/f_auto/q_auto/4JDJ7I1_1c22f3db_901b_48eb_a809_b5db753bd4cf_jpg",
+      "source": "RNZ",
+      "authoritative": false,
+      "publishedAt": "2026-12-16T00:00:20Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "19 things we can’t wait for in 2027",
+      "description": "From the Côte d’Azur to Brazil via the Old Vic and a certain Beatles rooftop, our writers pick their cultural highlights of the next year",
+      "url": "https://www.thenewworld.co.uk/19-things-we-cant-wait-for-in-2027/",
+      "imageUrl": "https://www.thenewworld.co.uk/wp-content/uploads/sites/2/2026/12/Arts1.jpg",
+      "source": "The New European",
+      "authoritative": false,
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "tech",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Volodymyr Zelenskyy says he is willing to step down if it would help end war",
+      "description": "Donald Trump said Volodymyr Zelenskyy should step down, adding: \"Let him do it.\"",
+      "url": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/eae7f73712405d84465c6a095061810f?impolicy=wcms_watermark_news&cropH=2413&cropW=4291&xPos=77&yPos=922&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-15T23:58:17Z",
+      "category": "conflict",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Donald Trump hosts Xi Jinping for private dinner in Miami, US-China AI guardrails in focus for talks",
+      "description": "US President Donald Trump is holding a private dinner with Chinese President Xi Jinping, with the two leaders expected to discuss artificial intelligence,",
+      "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-hosts-xi-jinping-for-private-dinner-in-miami-us-china-ai-guardrails-in-focus-for-talks/articleshow/136774126.cms",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-136774143,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "The Times of India",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T23:50:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Ainex Demonstrates ENAD for AI-Assisted Gastroscopy and Colonoscopy at HK Live Endoscopy 2026",
+      "description": "Live demonstration at the 40th International Workshop on Therapeutic Endoscopy highlights real-time lesion detection and diagnostic supportAinex discusses adoption with local clinicians and partners f",
+      "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/ainex-demonstrates-enad-for-ai-assisted-gastroscopy-and-colonoscopy-at-hk-live-endoscopy-2026/2491059",
+      "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/16/1350869.jpg",
+      "source": "The Manila Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T23:49:21Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Federal grand jury declined to indict James Comey over alleged leak",
+      "description": "Decision came days before federal judge dismissed charge ex-FBI director authorized disclosure of classified material",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+      "imageUrl": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=80172980c361a7e1c456bdeb4ded020c",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-15T23:40:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Pat Cummins ruled out of second Test due to injury; Donald Trump closes out G20 summit",
+      "description": "Steve Smith appointed captain for Adelaide Test; Donald Trump and Xi Jinping to discuss AI safety rails at dinner. Follow live.",
+      "url": "https://www.afr.com/politics/federal/australia-news-live-updates-us-and-india-secure-775b-trade-deal-to-reset-relationship-20261216-p61mr3",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.4174%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_234%2C$y_210/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_live_no_age_social_wm/25220158c5773721c7358287a3f84c92592af20a",
+      "source": "AFR",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T23:36:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "description": "Bloc is also proposing workers’ right to ‘disconnect’ from jobs across the EU.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-15T23:30:10Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "description": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-15T23:27:28Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The age of ‘deathtragy’",
+      "description": "UNILAG professor Owolabi Kuye's inaugural lecture blames 'deathtragy', where personal gain undermines common goals, for Nigeria's poverty despite vast asse",
+      "url": "https://punchng.com/the-age-of-deathtragy/",
+      "imageUrl": "https://cdn.punchng.com/wp-content/uploads/2025/11/25233812/LEKAN-SOTE-1200x630.jpg",
+      "source": "Punch Newspapers",
+      "authoritative": false,
+      "publishedAt": "2026-12-15T23:24:39Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    }
+  ]
+}

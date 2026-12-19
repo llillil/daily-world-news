@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T05:53:21.290Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域，共有 1 条紧急事件需要关注。热点议题包括：Iran hits eight oil tankers；Turkey wants to offload Russian；Bets on Hasina’s return cross。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 1,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 2,
+      "politics": 5,
+      "economy": 2,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began",
+      "description": "Drone and projectile strikes across the Gulf have coincided with a suspected Houthi attack off Djibouti, deepening fears of a widening maritime crisis",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-oil-tankers-strikes-hormuz-war-b3105440.html",
+      "imageUrl": "https://static.independent.co.uk/2026/12/18/16/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS.JPG?trim=0,340,0,339&width=1200&height=800&crop=1200:800",
+      "source": "The Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:35:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": true
+    },
+    {
+      "title": "Turkey wants to offload Russian S-400 systems to resolve US F-35 dispute, says defence minister",
+      "description": "Turkey wants to dispose of its Russian S-400 missile defence systems to resolve its dispute with Washington and regain access to the US F-35 fighter jet programme, Defence Minister Yasar Guler has sai",
+      "url": "https://www.moneycontrol.com/world/turkey-wants-to-offload-russian-s-400-systems-to-resolve-us-f-35-dispute-says-defence-minister-article-14107368.html",
+      "imageUrl": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215013156_Russian-S-400-missile.jpg",
+      "source": "Moneycontrol.com",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:50:29Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Bets on Hasina’s return cross Tk1cr on Polymarket, December odds just 9%",
+      "description": "Traders assign a 19% probability to her return by March 2027, according to the prediction market.",
+      "url": "https://www.tbsnews.net/bangladesh/bets-hasinas-return-cross-tk-1cr-polymarket-december-odds-just-9-1636901",
+      "imageUrl": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/08/22/sheikh_hasina_caricature_1.jpg",
+      "source": "The Business Standard",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:50:00Z",
+      "category": "economy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The Oldest Elephant Butchery Ever Found Has Richmond Connections",
+      "description": "VCU anthropologist Amy Rector directs Ethiopia's Ledi-Geraru Research Project, where her team found the oldest known elephant butchery, 2.6 million years old. She talks about the 2018 find, the long r",
+      "url": "https://rvamag.com/news-headlines/amy-rector-oldest-elephant-butchery-ledi-geraru.html",
+      "imageUrl": "https://rvamag.com/wp-content/uploads/2026/12/Amy-Rector-oldest-elephant-butchery-ledi-geraru_photo-courtesy-Amy-Rector_RVA-Magazine-2026-2.jpg",
+      "source": "RVA Mag",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:47:35Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Ukraine is given a choice between surrender and death",
+      "description": "After several European leaders at the G20 summit called out Russian President Vladimir Putin for failing to end the conflict, Trump said it takes ‌two ⁠sides ‌to end Russia's ⁠war on Ukraine.\n\"It take",
+      "url": "https://kyivindependent.com/ukraine-is-given-a-choice-between-surrender-and-death/",
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/AP23143805944927_20261218-164040-16x9.jpg",
+      "source": "The Kyiv Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:40:01Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+      "description": "MEPs condemned the use of intrusive surveillance tools against journalists as an attack on press freedom.",
+      "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/",
+      "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/18/GettyImages-1241641739.jpg",
+      "source": "www.politico.eu",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:39:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Engonga: Ex-Equatorial Guinea finance chief linked to 400 sex tapes reportedly released from prison",
+      "description": "Former head of Equatorial Guinea’s National Agency for Financial Investigation, Baltasar Ebang Engonga, has been released from Black Beach Prison in…",
+      "url": "https://dailypost.ng/2026/12/18/engonga-ex-equatorial-guinea-finance-chief-linked-to-400-sex-tapes-reportedly-released-from-prison/",
+      "imageUrl": "https://dailypost.ng/wp-content/uploads/2024/11/Baltasar-Engonga.jpg",
+      "source": "Daily Post Nigeria",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:38:42Z",
+      "category": "economy",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "From Holiday Lights to Bald Eagle Sightings: Mercer County, PA, Offers Family Activities This Winter",
+      "description": "VisitMercerCountyPA highlights holiday light displays, seasonal celebrations, and the 7th Annual Shenango Lake Eagle Fest, giving families opportunities to explore Western Pennsylvania during the holi",
+      "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/from-holiday-lights-to-bald-eagle-sightings-mercer-county-pa-offers-family-activities-this-winter/2494563",
+      "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/18/1400671.jpg",
+      "source": "The Manila Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:36:02Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Turkey wants to dispose of Russian S-400s, defence minister says",
+      "description": "By Tuvan GumrukcuANKARA, Dec 18 (Reuters) - Turkey wants to dispose of its Russian S-400 missile defence systems, Defence Minister Yasar Guler said on Friday, amid efforts to resolve a long-running di",
+      "url": "https://www.al-monitor.com/originals/2026/12/turkey-wants-dispose-russian-s-400s-defence-minister-says",
+      "imageUrl": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-18T172619Z_3_LYNXNPEMBH1PM_RTROPTP_3_RUSSIA-MISSILES.JPG?h=800a4b5c&itok=GZqmw-en",
+      "source": "Al-Monitor",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:34:34Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Anglican leaders communionwide share Advent messages",
+      "description": "[Anglican Communion News Service] Throughout December, Anglicans around the world have been sharing Advent messages of hope and reflection. This compilation brings together excerpts from those mess…",
+      "url": "https://episcopalnewsservice.org/2026/12/18/anglican-leaders-communionwide-share-advent-messages/",
+      "imageUrl": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
+      "source": "Episcopal News Service",
+      "authoritative": false,
+      "publishedAt": "2026-12-18T17:32:40Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    }
+  ]
+}

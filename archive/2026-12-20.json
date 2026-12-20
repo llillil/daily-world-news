@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T05:51:17.613Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦地区冲突领域。热点议题包括：2 killed when high；Pope Leo XIV Awards 2026；China Expands Its Soft Power。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 4,
+      "economy": 1,
+      "politics": 2,
+      "policy": 2
+    }
+  },
+  "articles": [
+    {
+      "title": "2 killed when high-speed train hits car at railway crossing in Germany",
+      "description": "Train traveling from Bonn to Berlin strikes car near Potsdam, killing both occupants and derailing its lead power car; none of the passengers is injured | Anadolu",
+      "url": "https://aa.com.tr/en/europe/2-killed-when-high-speed-train-hits-car-at-railway-crossing-in-germany/4164749",
+      "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_b20420ed506c620d6421be83d80cc4c2.jpg",
+      "source": "Anadolu Ajansı",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:48:40Z",
+      "category": "conflict",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Pope Leo XIV Awards 2026 Ratzinger Prize to Notre Dame Theologian John Cavadini",
+      "description": "The Holy Father highlighted the importance of theology as a way of life, encouraging theologians to build up the Church and serve society as witnesses to wisdom.",
+      "url": "https://www.ncregister.com/news/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
+      "imageUrl": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/20261219111232_c24e9d5d3999b991f0e385ad521d8a7ed23a1ff1505fee15b9e1dd2744b5e5e5.jpg",
+      "source": "National Catholic Register",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:25:56Z",
+      "category": "conflict",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "China Expands Its Soft Power in Africa Through Education, Development and Cultural Ties",
+      "description": "China is expanding its influence in Africa beyond trade, investment and infrastructure, placing greater emphasis on educational exchanges, cultural diplomacy",
+      "url": "https://africa.dailynewsegypt.com/china-expands-its-soft-power-in-africa-through-education-development-and-cultural-ties/",
+      "imageUrl": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/IMG_252cb857-f2bd-4150-b272-03ad0135ea8e.jpg",
+      "source": "DNE Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:17:24Z",
+      "category": "economy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "National Guard Establishes Recruitment Center For Foreign Nationals",
+      "description": "National Guard Establishes Recruitment Center For Foreign Nationals. According to an Ukrinform correspondent, National Guard Commander Oleksandr Pivnenko announ",
+      "url": "https://menafn.com/1112140128/National-Guard-Establishes-Recruitment-Center-For-Foreign-Nationals",
+      "imageUrl": "https://menafn.com/updates/pr/2026-12/19/U_106b6image_story.jpg",
+      "source": "Mena FN",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:06:33Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "description": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected ",
+      "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T140421Z_482661186_RC2PPOA7ORPD_RTRMADP_3_HEALTH-WHO-2-1024x683.jpg",
+      "source": "PBS",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:04:41Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The 2026 Interesties Awards",
+      "description": "The 2026 Interesties Awards featuring Anna Breman, AI, oil, the housing market, ASB, ANZ, Fonterra, Donald Trump, Jensen Huang, the FMA, Qiulae Wong, Warren Buffett & more",
+      "url": "https://www.interest.co.nz/economy/141419/2026-interesties-awards-featuring-anna-breman-ai-oil-housing-market-asb-anz-fonterra",
+      "imageUrl": "https://www.interest.co.nz/sites/default/files/2026-12/2026-yearend-payne.jpg",
+      "source": "Interest.co.nz",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T17:00:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Iran steps up attacks on anchored tankers in Hormuz Strait",
+      "description": "Iran has been expanding the range and velocity of its attacks on tankers in the Strait of Hormuz and beyond as the US seeks to choke off its economy through a blockade – with stepped up strikes on def",
+      "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+      "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152654723.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T16:56:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+      "description": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "imageUrl": "https://i.guim.co.uk/img/media/6e4f71c0bda1446120133789489cf7e6d13cc920/146_0_2007_1606/master/2007.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=234dec2460e8fadb79a10b5ca39dcb2c",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-19T16:50:00Z",
+      "category": "policy",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea",
+      "description": "For Brovdi, \"Operation Griffin's Claws\" is the convergence of several distinct lines of work into one USF campaign, he told the Kyiv Independent in an exclusive interview, the first time he had public",
+      "url": "https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/",
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2280205229_20261219-130156_20261219-161016-16x9.jpg",
+      "source": "The Kyiv Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-19T16:41:41Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

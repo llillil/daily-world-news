@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T07:15:25.621Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Bulgaria's population is down 28.5%；US Columbia；€2.87 billion in prizes to。本日共收录 7 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 7,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "politics": 6,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Bulgaria's population is down 28.5% since 1989, with most of the loss before EU entry",
+      "description": "Bulgaria's population fell to 6.42mn at the end of 2025, 28.5% below its 1989 peak, as deaths ran at almost twice the rate of births.",
+      "url": "https://www.intellinews.com/bulgarias-population-is-down-28-5-since-1989-with-most-of-the-loss-before-eu-entry/",
+      "imageUrl": "https://www.intellinews.com/wp-content/uploads/2026/12/BEN_HOLD_news_data_bulgaria_population_fact_check_l786591d8-story-pic.png",
+      "source": "IntelliNews",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T19:12:12Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "US Columbia-Class Submarines Costs Exceed Estimates by Nearly $12Bln - GAO",
+      "description": "WASHINGTON, December 21 (RIA Novosti) - Construction of the US Navy's Columbia-class submarines is running 18 months behind schedule and is costing the country's budget nearly $12 billion more than or",
+      "url": "https://www.nampa.org/text/23095920",
+      "imageUrl": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+      "source": "www.nampa.org",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T19:11:44Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "€2.87 billion in prizes to be won in Tuesday's El Gordo Christmas lottery",
+      "description": "Draw will begin at 9am at Teatro Real in Madrid",
+      "url": "https://www.catalannews.com/life-style/item/287-in-prizes-to-be-won-in-tuesdays-el-gordo-christmas-lottery",
+      "imageUrl": "https://cdn-acn.watchity.net/acn/catn_oldmedia/images/2017/12/foto_3297483.jpg",
+      "source": "Catalan News",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T19:07:48Z",
+      "category": "politics",
+      "region": "🇮🇳 印度",
+      "urgent": false
+    },
+    {
+      "title": "Romantic partners offer only modest boost to life satisfaction, study finds",
+      "description": "Bridget Jones was wrong: single people have less reason than they think to envy those in relationships, according to a major piece of research.",
+      "url": "https://www.graphic.com.gh/lifestyle/life/romantic-partners-offer-only-modest-boost-to-life-satisfaction-study-finds.html",
+      "imageUrl": "https://www.graphic.com.gh/images/2025/dec/28/studye.jpg",
+      "source": "Graphic Online",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T19:07:37Z",
+      "category": "tech",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Somali President Meets Ethiopia’s Abiy Amid Military Setbacks in South West State",
+      "description": "ADDIS ABABA – Somali President Hassan Sheikh Mohamud on Monday held talks with Ethiopian Prime Minister Abiy Ahmed as his government faced mounting military and political pressure following advances b",
+      "url": "https://chimpreports.com/somali-president-meets-ethiopias-abiy-amid-military-setbacks-in-south-west-state/",
+      "imageUrl": "https://cdn-network.chimpreports.com/wp-content/uploads/2026/12/mohamud.jpeg",
+      "source": "ChimpReports",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T19:01:08Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "U.S. narratives cast China’s space cooperation in Cold War terms",
+      "description": "On Nov. 25, China's Shenzhou-24 spacecraft lifted off from the Jiuquan Satellite Launch Center carrying three crew members, including Pakistani payload specialist Muhammad Zeeshan Ali. Hours later, Al",
+      "url": "https://www.peoplesworld.org/article/u-s-narratives-cast-chinas-space-cooperation-in-cold-war-terms/",
+      "imageUrl": "https://www.peoplesworld.org/wp-content/uploads/2026/12/China-Pakistan-space-mission.jpg",
+      "source": "People's World",
+      "authoritative": false,
+      "publishedAt": "2026-12-21T18:50:03Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Russia's Kaliningrad region an anomaly on maps causing military tension for Europe and NATO",
+      "description": "A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.",
+      "url": "https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/3f2433cfd5a6e3560ab3f98ec8cbaac1?impolicy=wcms_watermark_news&cropH=720&cropW=1280&xPos=0&yPos=68&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-21T18:49:50Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

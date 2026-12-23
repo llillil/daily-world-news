@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T06:50:34.030Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Why Trump’s hostile takeover of；A Deadly Coronavirus Is Spreading；International press photo contest opens。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 8,
+      "policy": 2
+    }
+  },
+  "articles": [
+    {
+      "title": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+      "description": "Donald Trump is now officially in the smash-and-grab portion of his presidency.",
+      "url": "https://www.cnn.com/2026/12/22/politics/trump-corruption-red-cross-sale",
+      "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2307907110.jpg?c=16x9&q=w_800,c_fill",
+      "source": "CNN",
+      "authoritative": true,
+      "publishedAt": "2026-12-22T18:45:53Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "A Deadly Coronavirus Is Spreading in China",
+      "description": "A mysterious coronavirus that's spreading in northwestern China has so far killed one person and infected two others, alarming scientists.",
+      "url": "https://futurism.com/health-medicine/deadly-coronavirus-spreading-china-mers",
+      "imageUrl": "https://futurism.com/wp-content/uploads/2026/12/new-virus-spreading.jpg?quality=85&w=1200",
+      "source": "Futurism",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:40:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "International press photo contest opens for entries, with Somali photojournalists eligible to apply",
+      "description": "The 13th Andrei Stenin International Press Photo Contest accepts work from photographers around the world until 28 February 2027",
+      "url": "https://sonna.so/en/article/International-press-photo-contest-opens-for-entries-with-Somali-photojournalists-eligible-to-apply",
+      "imageUrl": "https://sonna.so/uploads/en/2026/12/1797962337887-Screenshot-2026-12-22-205617.png",
+      "source": "Somali National News Agency",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:38:50Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "US Embassy in Abuja and Consulate General Lagos to Close for Christmas 2026",
+      "description": "The United States Embassy in Abuja and the Consulate General in Lagos will be closed for three days over the Christmas period, the mission announced.",
+      "url": "https://www.legit.ng/world/1748171-us-embassy-abuja-consulate-general-lagos-close-christmas-2026/",
+      "imageUrl": "https://cdn.legit.ng/images/1200x675/209e0cf7fff5e79a.jpeg?v=1",
+      "source": "Legit.ng",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:38:46Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "description": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation ‘corrupt’.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-22T18:37:12Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2aa248275c-1797956168.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-22T18:37:12Z",
+      "category": "policy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Anatomy of an asymmetric confrontation: The Alliance of Sahel States versus extremist insurgents",
+      "description": "Ten years of Western-backed military operations have failed to defeat ISIS and al Qaeda affiliates in the Sahel. What approach…",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/anatomy-of-an-asymmetric-confrontation-the-alliance-of-sahel-states-versus-extremist-insurgents/",
+      "imageUrl": "https://www.atlanticcouncil.org/wp-content/uploads/2026/12/c041f58ce5d4346c3179c101ae5385d24219bdc1be5c790a0ca4aa133aa2-e1797887162372.jpg",
+      "source": "Atlantic Council",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:36:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Sudan’s Cardinal Zubeir Calls for Servant Leadership and Respect for Diversity in South Sudan",
+      "description": "Sudan’s Gabriel Cardinal Zubeir Wako has called for servant leadership, accountability in the exercise of power and respect for diversity as essential foundations for peace and sustainability in South",
+      "url": "https://www.aciafrica.org/index.php/news/26167/sudans-cardinal-zubeir-calls-for-servant-leadership-and-respect-for-diversity-in-south-sudan",
+      "imageUrl": "https://www.aciafrica.org/index.php/images/aci-africa_nick_if20-south-africa-2026-12-22t182551_1797961021.jpg?w=1200&format=jpeg",
+      "source": "ACI Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:30:12Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Source of Mers virus cases in China remains unexplained",
+      "description": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+      "url": "https://www.bbc.com/news/articles/cjn55ze74y5vo",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-22T18:28:47Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The Seimas of Lithuania has banned Russians and Belarusians from buying real estate near strategic facilities",
+      "description": "УНН Politics ✎ The amendments were supported by 88 members of parliament, with four abstaining. The law will enter into force on January 1, 2027,\nif signed by the pr…",
+      "url": "https://unn.ua/en/news/the-lithuanian-seimas-has-banned-russians-and-belarusians-from-buying-real-estate-near-strategic-facilities",
+      "imageUrl": "https://unn.ua/img/2026/12/22/1797963531-4274-large.webp",
+      "source": "Українські Національні Новини (УНН)",
+      "authoritative": false,
+      "publishedAt": "2026-12-22T18:19:51Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T06:59:14.545Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Giant Snake from the Depths；The Myth of Chinese Tech；UN Security Council Extends AU。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 3,
+      "policy": 1,
+      "conflict": 3,
+      "tech": 3
+    }
+  },
+  "articles": [
+    {
+      "title": "Giant Snake from the Depths of the Amazon: Will Smith is Involved in the Discovery of a New Species of Anaconda",
+      "description": "### **Discovery During Filming**",
+      "url": "https://news.inbox.eu/1515c1s-giant-snake-from-the-depths-of-the-amazon-will-smith-is-involved-in-the-discovery-of-a-new-species-of-anaconda?language=en",
+      "imageUrl": "https://news.inbox.eu/w/img/68/8a/688ae56851a1dcde95.webp",
+      "source": "Inbox.eu",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:57:42Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "The Myth of Chinese Tech Imperialism",
+      "description": "John Minnich: China’s rise is flipping the script on global technology flows. Technology transfers from advanced economies helped fuel China’s emergence...",
+      "url": "https://www.almendron.com/tribuna/the-myth-of-chinese-tech-imperialism/",
+      "imageUrl": "https://www.almendron.com/tribuna/wp-content/uploads/2026/12/the-myth-of-chinese-tech-imperialism.webp",
+      "source": "Asociación Almendrón",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:55:03Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "UN Security Council Extends AU Mission in Somalia for Another Year",
+      "description": "Resolution 2847 keeps AUSSOM in place until 31 December 2027",
+      "url": "https://www.dawan.africa/news/un-security-council-extends-au-mission-in-somalia-for-another-year",
+      "imageUrl": "https://www.dawan.africa/news-image?url=https%3A%2F%2Futfs.io%2Ff%2Fv9D9ylrdiyZgQJrrP1NRdbUrxq3Qtfi2wyhYNn47WFglH5Gu",
+      "source": "Dawan Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:53:56Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Finland shoots down unidentified object as Russia bombards Ukraine",
+      "description": "Finland says it destroyed a suspected missile or drone in its airspace as Russia steps up strikes on Ukraine ahead of a planned Christmas ceasefire.",
+      "url": "https://www.smh.com.au/world/europe/finland-shoots-down-unidentified-object-as-russian-bombards-ukraine-20261224-p61ol7.html",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79",
+      "source": "SMH.com.au",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:52:17Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "‘‘Start with what you have’’ - Paula Ingabire on Africa’s digital imperative",
+      "description": "Ghana: Africa’s developmental trajectory hinges on an ecosystem of leaders who prioritise collaborative, purpose-driven governance over institutional titles, Rwanda’s Minister of ICT and Innovation, H",
+      "url": "https://thebftonline.com/article/start-with-what-you-have-rwanda-ict-minister-paula-ingabire-on-africa-s-digital-imperative",
+      "imageUrl": "https://thebftonline.com/og/article/start-with-what-you-have-rwanda-ict-minister-paula-ingabire-on-africa-s-digital-imperative.jpg?v=72534-h9llj2",
+      "source": "Business & Financial Times",
+      "authoritative": true,
+      "publishedAt": "2026-12-23T18:49:50Z",
+      "category": "tech",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+      "description": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump’s inauguration to his second presidential term in January 2025.",
+      "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223801Z_755726110_RC2M8PAIKW1N_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+      "source": "PBS",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:42:37Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Egypt offers to help Sudan build its first strategic planning system",
+      "description": "Egypt has offered to help Sudan set up its first strategic planning system, Minister of Planning and Economic Development Ahmed Rostom said after meeting Sudan’s Minister of State for Finance and Econ",
+      "url": "https://dailynewsegypt.com/2026/12/23/egypt-offers-to-help-sudan-build-its-first-strategic-planning-system/",
+      "imageUrl": "https://images.dailynewsegypt.com/2026/12/IMG_4379.jpeg",
+      "source": "Daily News Egypt",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:36:29Z",
+      "category": "tech",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "description": "SpaceX acknowledged it later lifted the restrictions on the contracted service lines in Ukrainian-controlled territory to protect civilians.",
+      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2147687779_20261223-183205-16x9.jpg",
+      "source": "The Kyiv Independent",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:32:43Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "“Higher rank calls for deeper sense of duty”: Catholic Bishop to Newly Promoted Lieutenant General in South Sudan",
+      "description": "Bishop Edward Hiiboro Kusalla of the Catholic Diocese of Tombura-Yambio in South Sudan has called for humility, integrity, and commitment to national service as he congratulated Africano Mande Gedima ",
+      "url": "https://www.aciafrica.org/news/26189/higher-rank-calls-for-deeper-sense-of-duty-catholic-bishop-to-newly-promoted-lieutenant-general-in-south-sudan",
+      "imageUrl": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-23t192028_1798050365.jpg?w=1200&format=jpeg",
+      "source": "ACI Africa",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:32:38Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Cyber attacks could send federal staff back to the office",
+      "description": "Tens of thousands of federal public servants could be called back to the office if cyber attacks disrupt remote access to government systems.",
+      "url": "https://www.canberratimes.com.au/story/9413683/cyber-attacks-could-send-federal-staff-back-to-the-office/",
+      "imageUrl": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/262473761/1a72b439-3433-4f75-a9cb-f182e267c983.jpg/r0_12_1920_1020_w1200_h630_fmax.jpg",
+      "source": "The Canberra Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-23T18:32:28Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

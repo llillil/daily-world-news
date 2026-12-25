@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T07:20:27.141Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦地区冲突领域。热点议题包括：UK city council tells Christmas；Denmark Supports Moroccan Autonomy Plan；Russia expands entry ban list。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "policy": 2,
+      "politics": 2,
+      "tech": 2,
+      "conflict": 3
+    }
+  },
+  "articles": [
+    {
+      "title": "UK city council tells Christmas markets not to be too Christian: report",
+      "description": "A Liverpool City Council equality impact assessment reportedly warned Christmas market operators that focusing solely on Christmas may exclude other faiths.",
+      "url": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
+      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/liverpool-christmas-market-st-george-plateau.jpg",
+      "source": "Fox News",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:10:39Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Denmark Supports Moroccan Autonomy Plan",
+      "description": "Denmark stated on Friday that the Moroccan Autonomy Plan “constitutes a solid basis for reaching a solution accepted by the parties.” This position was expressed in the jointRead More...",
+      "url": "https://dailyguidenetwork.com/denmark-supports-moroccan-autonomy-plan/",
+      "imageUrl": "https://dailyguidenetwork.com/wp-content/uploads/2026/12/62c50033-42e7-4d9b-9d05-9b7bcdbbace4.jpeg",
+      "source": "DailyGuide Network",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:04:18Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Russia expands entry ban list in response to EU sanctions",
+      "description": "MOSCOW, Dec. 24 (Xinhua) -- Russia has significantly expanded the list of European representatives banned from entering the country in response to the European Union's (EU) 22nd package of sanctions a",
+      "url": "https://www.nampa.org/text/23098257",
+      "imageUrl": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+      "source": "www.nampa.org",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:03:23Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
+      "description": "When AI chatbots answer health queries, how good are they at sticking to safe medical advice if users don’t like what they hear? A new study found the leading models cave under pressure from patients ",
+      "url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072",
+      "imageUrl": "https://i.cbc.ca/ais/1531be01-587b-47db-9524-e47ef4647134,1798125453589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C180%2C3000%2C1687%29%3BResize%3D620",
+      "source": "CBC",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:02:46Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Queen Mary and King Frederik keep Queen Margrethe’s 41-year-old Christmas tradition alive in new family portrait",
+      "description": "Queen Mary and her daughters embraced an effortlessly elegant winter aesthetic",
+      "url": "https://www.hola.com/us/royals/20261224942929/queen-mary-king-frederik-keep-queen-margrethe-christmas-tradition-alive/",
+      "imageUrl": "https://www.hola.com/us/horizon/landscape/1200/2e95b6f792d4-copenhagen-denmark-queen-mary-of-denmark-and-king-frederik-x-of-denmark-arrive.jpg",
+      "source": "HOLA",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:00:25Z",
+      "category": "tech",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
+      "description": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/4tyQCztJb8meieV8znS9jX-1920-80.jpg",
+      "source": "Space",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:00:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "description": "Tests using several AI chatbots found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "imageUrl": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=323c72a1af0cfdbf165727ca906e863b",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-24T19:00:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Putin calls victory in Ukraine certain, Faridaily reports",
+      "description": "The war came up at Vladimir Putin’s Kremlin meeting with top business leaders, but it was not the main topic, two people who attended told the news outlet Faridaily.",
+      "url": "https://meduza.io/en/news/2026/12/24/putin-gave-business-leaders-no-timeline-for-ending-the-war-in-ukraine-but-said-russia-s-victory-is-certain-the-newsletter-faridaily-reports",
+      "imageUrl": "https://meduza.io/imgly/share/1798138958/en/news/2026/12/24/putin-gave-business-leaders-no-timeline-for-ending-the-war-in-ukraine-but-said-russia-s-victory-is-certain-the-newsletter-faridaily-reports",
+      "source": "Meduza",
+      "authoritative": false,
+      "publishedAt": "2026-12-24T19:00:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Experts weigh in on whether US military training off Cuba may lead to an attack",
+      "description": "After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.",
+      "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/b8e5b71f0e5ab86aea9a8ecd8c6e1039?impolicy=wcms_watermark_news&cropH=1855&cropW=3298&xPos=174&yPos=349&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-24T18:59:20Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

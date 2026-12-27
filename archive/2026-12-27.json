@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T06:48:09.963Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Brazil's Lula announces return to；Airlines add 28,700 more seats；Zelensky Warns Of Possible \"Massive\"。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 4,
+      "tech": 1,
+      "conflict": 2,
+      "policy": 2,
+      "disaster": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Brazil's Lula announces return to Davos after two decades",
+      "description": "Brazilian President Luiz Inacio Lula da Silva has announced plans to attend the World Economic Forum's annual meeting in Davos, Switzerland, returning to the gathering",
+      "url": "https://www.nation.com.pk/26-Dec-2026/brazil-s-lula-announces-return-davos-two-decades",
+      "imageUrl": "https://www.nation.com.pk/digital_images/large/2026-12-27/brazil-s-lula-announces-return-davos-two-decades-1798313276-5829.png",
+      "source": "The Nation (Pakistan )",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:48:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Airlines add 28,700 more seats on flights leaving Ghana this December",
+      "description": "Airlines operating flights from Ghana have increased their scheduled departing seat capacity by 28,700 this December, representing a 10.1 per cent rise compared with the same period last year.",
+      "url": "https://www.myjoyonline.com/airlines-add-28700-more-seats-on-flights-leaving-ghana-this-december/",
+      "imageUrl": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.03.53.jpeg",
+      "source": "MyJoyOnline",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:47:39Z",
+      "category": "tech",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Zelensky Warns Of Possible \"Massive\" Russian Strikes Before New Year",
+      "description": "Kyiv's intelligence \"have have obtained clear information about Russia's preparations for new strikes\".",
+      "url": "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314",
+      "imageUrl": "https://c.ndtvimg.com/2026-08/4hr8lmq_volodymyr-zelensky_625x300_23_August_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "source": "NDTV",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:44:34Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Iran’s nuclear policy remains unchanged: Araghchi",
+      "description": "Araghchi says Iran’s ban on the development of nuclear weapons remains unchanged despite the US-Israeli war of aggression.",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784145/irans-nuclear-policy-remains-unchanged-fm-araghchi",
+      "imageUrl": "https://www.presstv.co.uk/social-image/Photo/2026/12/26/89dc8cbd-5d15-45c7-a555-7f5a1253ef0a.jpg",
+      "source": "PressTV",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:40:11Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Hong Kong Opens Job Route Without University Degree, Sets Age Limit Of 18 To 40",
+      "description": "Hong Kong has created a route into its labour market for skilled foreigners who never obtained a university degree, with entry restricted to applicants aged 18 to 40",
+      "url": "https://yen.com.gh/world/318095-hong-kong-opens-job-route-university-degree-sets-age-limit-18-40/",
+      "imageUrl": "https://cdn.yen.com.gh/images/1200x675/db93d6dff0630a6c.jpeg?v=1",
+      "source": "Yen News",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:39:58Z",
+      "category": "policy",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Azerbaijan’s presidential aide holds talks with senior Iranian officials in Tehran",
+      "description": "TEHRAN — Hikmat Hajiyev, assistant to the president of the Republic of Azerbaijan and head of the Foreign Policy Affairs Department of the Presidential Administration, held talks with several senior I",
+      "url": "https://www.tehrantimes.com/news/533503/Azerbaijan-s-presidential-aide-holds-talks-with-senior-Iranian",
+      "imageUrl": "https://media.mehrnews.com/d/2026/12/26/4/6315872.jpg?ts=1798303838237",
+      "source": "Tehran Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:36:18Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Needles search and rescue effort prompted by noisy seals",
+      "description": "A lifeboat searches the coastline and coastguards abseil down cliffs after \"shouting\" is heard.",
+      "url": "https://www.bbc.com/news/articles/c6kggn45e27xo",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/1f23/live/df698970-014a-11f2-b31d-41f86b6a9378.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-26T18:27:51Z",
+      "category": "disaster",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.com/news/articles/c6y44ped40gzo",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-26T18:27:47Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Denmark, Greenland to establish new ranger unit to boost Arctic preparedness",
+      "description": "OSLO, Dec. 26 (Xinhua) -- Denmark and Greenland have agreed to establish a new ranger unit to strengthen local defense and emergency preparedness in the Arctic territory, the Danish Ministry of Defens",
+      "url": "https://www.nampa.org/text/23099121",
+      "imageUrl": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+      "source": "www.nampa.org",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:25:40Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Legal Groups Sue Over New Immigration Court Deadlines They Say Put Lives at Risk",
+      "description": "The Trump administration cut the time immigration lawyers have to complete key processes from months to just 10 days.",
+      "url": "https://truthout.org/articles/legal-groups-sue-over-new-immigration-court-deadlines-they-say-put-lives-at-risk/",
+      "imageUrl": "https://truthout.org/app/uploads/2026/12/GettyImages-2288466057-1200x675.jpg",
+      "source": "Truthout",
+      "authoritative": false,
+      "publishedAt": "2026-12-26T18:24:14Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

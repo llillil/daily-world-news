@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T07:40:37.110Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Latvia proposes restricting dual citizenship；Sudan declares Ethiopia 'aggressor' as；Pakistan, five countries warn Ethiopia。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 7,
+      "tech": 1,
+      "policy": 1,
+      "conflict": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Latvia proposes restricting dual citizenship with Russia and Belarus for children",
+      "description": "Latvia's Interior Minister has proposed restricting the possibility of children acquiring dual citizenship with Russia and Belarus when they obtain Latvian citizenship.",
+      "url": "https://www.azernews.az/region/270005.html",
+      "imageUrl": "https://www.azernews.az/media/2026/12/27/197983887922005.jpg",
+      "source": "AzerNews",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:35:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Sudan declares Ethiopia 'aggressor' as thousands flee fighting",
+      "description": "Thousands flee eastern Sudan as fighting near the Ethiopia border raises fears of a new front in the country’s devastating civil war.",
+      "url": "https://www.newarab.com/news/sudan-declares-ethiopia-aggressor-thousands-flee-fighting",
+      "imageUrl": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/1253480532.jpeg?itok=CfUpF3M4",
+      "source": "The New Arab",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:30:19Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Pakistan, five countries warn Ethiopia border could become new flashpoint in Sudan war",
+      "description": "Nations reaffirm support for Sudan's sovereignty, territorial integrity.Urge neighbouring states to secure borders, halt military support.Call for non-interference and a Sudanese-led political settlem",
+      "url": "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
+      "imageUrl": "https://www.geo.tv/assets/uploads/updates/2026-12-28/696726_042710_updates.jpg",
+      "source": "Geo News",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:23:22Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Young Chinese return to handwritten notebooks amid the rise of AI",
+      "description": "Growing numbers of young adults and students in China are turning back to handwritten notebooks as a deliberate counterweight to AI tools, constant notifications, and screen fatigue.Rather than...",
+      "url": "https://www.thenews.com.pk/latest/1429348-young-chinese-return-to-handwritten-notebooks-amid-the-rise-of-ai",
+      "imageUrl": "https://www.thenews.com.pk/assets/uploads/2026-12-27/1429348_121846_updates.jpg",
+      "source": "The News International",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:18:00Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Albanese and Labor score highly in chaotic year of international relations",
+      "description": "Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.",
+      "url": "https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e7cd26785f409efc09a87ef2906c2dcf?impolicy=wcms_watermark_news&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-27T19:15:14Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "What we know about the deadly stampede in Cameroon",
+      "description": "At least 21 people – mostly young women – were killed in a crush as thousands of fans headed to a stadium in Cameroon’s capital to see Tiakola, who has now cancelled the rest of his African tour.",
+      "url": "https://www.theage.com.au/world/africa/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say-20261228-p61oxx.html",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/764492c8189589ec36542987d26b46eefc644eae",
+      "source": "The Age",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:13:02Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "How Türkiye became a massive weapons exporter and global politics powerhouse",
+      "description": "As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.",
+      "url": "https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/107af4f52185804fabc37c84816112ee?impolicy=wcms_watermark_news&cropH=1549&cropW=2754&xPos=0&yPos=85&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-27T19:11:38Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "GCN seeks parliamentary support for legal reforms to boost women’s political representation",
+      "description": "The NGO Gender Coordination Network (NGO-GCN) in Malawi has begun engaging male and female Members of Parliament individually to build support for legal reforms aimed at increasing women’s representat",
+      "url": "https://www.environewsnigeria.com/malawi-ngo-gcn-seeks-parliamentary-support-for-legal-reforms-to-boost-womens-political-representation/",
+      "imageUrl": "https://www.environewsnigeria.com/wp-content/uploads/2026/12/NGO_GCN.jpeg",
+      "source": "EnviroNews Nigeria",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:11:38Z",
+      "category": "politics",
+      "region": "🇨🇳 中国",
+      "urgent": false
+    },
+    {
+      "title": "Sinn Féin says Irish government and EU must 'stand up' to US amid fears of Cuba attack",
+      "description": "US media reports have suggested President Donald Trump could order an operation to oust the Cuban government.",
+      "url": "https://www.thejournal.ie/us-cuba-sinn-fien-7269809-Dec2026/",
+      "imageUrl": "https://img-lambda.thejournal.ie/article/7269809/river?version=7269915&v=ef65eec8&height=400",
+      "source": "The Journal",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:09:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "New Zealand Green List Jobs: Salaries Foreign Workers Can Earn in High",
+      "description": "Explore New Zealand Green List jobs and discover the salaries foreign workers can earn in high-demand occupations, including key skilled professions.",
+      "url": "https://yen.com.gh/world/318114-new-zealand-green-list-jobs-salaries-foreign-workers-earn-high-demand-occupations/",
+      "imageUrl": "https://cdn.yen.com.gh/images/1200x675/5ea6a228ee055cf2.jpeg?v=1",
+      "source": "Yen News",
+      "authoritative": false,
+      "publishedAt": "2026-12-27T19:08:08Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    }
+  ]
+}

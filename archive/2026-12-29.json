@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T07:51:51.354Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Cuban president Diaz；Nancy Guthrie’s daughter and son；Does Iran Have Nuclear Weapons?。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 5,
+      "policy": 1,
+      "conflict": 4
+    }
+  },
+  "articles": [
+    {
+      "title": "Cuban president Diaz-Canel says US government seeking to 'exterminate' Cuba",
+      "description": "Cuban President Miguel Diaz-Canel said on Monday (all times local) the US government is seeking to \"exterminate\" his country and that Cuba's leadership will not stop in defence of their country.",
+      "url": "https://www.rnz.co.nz/news/world/3379128/cuban-president-diaz-canel-says-us-government-seeking-to-exterminate-cuba",
+      "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--J124POQg--/t_tohu-badge-facebook/f_auto/q_auto/4JCVFUO_AFP__20261228__E3JV99G__v1__HighRes__CubaUsConflictAttackProtest_jpg",
+      "source": "RNZ",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:46:28Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’",
+      "description": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, say they are considering leaving Tucson due to harassment",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+      "imageUrl": "https://i.guim.co.uk/img/media/c16e9311e64139fbd05ffb04eb27c7cd399c831f/1035_0_7539_6035/master/7539.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=90fccbfe1490847b8f3dc93dc4672061",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-28T19:46:00Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Does Iran Have Nuclear Weapons? IAEA Inspectors Still Cannot Verify 440kg of Enriched Uranium - What Is Known and What Is Not",
+      "description": "There is no public evidence that Iran has built or tested a nuclear weapon as of late December 2026. The serious concern is different: inspectors cannot",
+      "url": "https://www.mcgoo.com.au/does-iran-have-nuclear-weapons-iaea-inspectors-still-cannot-verify-440kg-of-enriched-uranium-what-is-known-and-what-is-not/",
+      "imageUrl": "https://www.mcgoo.com.au/wp-content/uploads/2026/12/nuclear.webp",
+      "source": "www.mcgoo.com.au",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:44:14Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Former US ambassador suggests Somali government struck deal with Al-Shabaab",
+      "description": "Former US ambassador to Somalia Larry André questions whether Hassan Sheikh Mohamud's government struck a deal with Al-Shabaab to move troops on Baidoa.",
+      "url": "https://www.somaliguardian.com/news/somalia-news/somalia-us-ambassador-al-shabab-baidoa-deal/",
+      "imageUrl": "https://www.somaliguardian.com/wp-content/uploads/2026/08/5-3.jpg",
+      "source": "Somali Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-28T19:43:48Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Japanese Politician Wore a Bra to Protest Government Spending in 2020 and Now Poses in One to Reach Young Voters",
+      "description": "Japanese assembly member Kana Shindo has attracted attention through an unusual blend of political activity and public-facing media appearances.",
+      "url": "https://www.ibtimes.co.uk/japanese-politician-kana-shindo-magazine-feature-1841444",
+      "imageUrl": "https://d.ibtimes.co.uk/en/full/1853120/kana-shindo.png",
+      "source": "International Business Times UK",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:42:56Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "description": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "url": "https://www.bbc.com/news/articles/ckeddn7gq3d1o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/a5d7/live/fd69eec0-02de-11f2-93fb-ad5532332e86.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-28T19:39:18Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "The Pope Got a Puppy",
+      "description": "Pope Leo got a new puppy, a white Chow Chow named Max, that was gifted to him by Peruvian Catholics last month.",
+      "url": "https://www.thecut.com/article/the-pope-got-a-puppy.html",
+      "imageUrl": "https://pyxis.nymag.com/v1/imgs/fa0/a8e/02533682e8d5caecabe5cfc9fbb803470f-pope-leo.1x.rsocial.w1200.jpg",
+      "source": "The Cut",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:39:10Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+      "description": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for",
+      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+      "imageUrl": "https://static.dw.com/image/80309834_6.jpg",
+      "source": "DW.com",
+      "authoritative": true,
+      "publishedAt": "2026-12-28T19:34:58Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "6 hurt in US gurdwara shooting, one arrested",
+      "description": "Six persons were injured in a shooting at a gurdwara in California’s San Joaquin County, about 115 km east of San Francisco, and one suspect was arrested.",
+      "url": "https://www.tribuneindia.com/news/india/6-hurt-in-us-gurdwara-shooting-one-arrested/",
+      "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTlkMTUwNDMwLTAyZjUtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "source": "The Tribune",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:33:51Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Trump Officials Know Their Cuba War Intel Is ‘Fake’",
+      "description": "Donald Trump started another illegal war. Administration officials privately admit there's no reason for a war on Cuba – and they’re barely hiding it.",
+      "url": "https://zeteo.com/p/trump-officials-cuba-war-intel-fake",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!1qti!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef259441-812b-4713-a180-0a0c25fa7296_1800x1200.jpeg",
+      "source": "Zeteo | Substack",
+      "authoritative": false,
+      "publishedAt": "2026-12-28T19:30:29Z",
+      "category": "conflict",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    }
+  ]
+}

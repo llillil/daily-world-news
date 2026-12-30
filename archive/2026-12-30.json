@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T07:34:09.654Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦地区冲突领域，共有 1 条紧急事件需要关注。热点议题包括：US isolated as UN security；An 11；UN Security Council members spar。本日共收录 9 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 9,
+    "urgentCount": 1,
+    "estimatedReadMinutes": 1,
+    "categories": {
+      "conflict": 5,
+      "politics": 2,
+      "tech": 1,
+      "policy": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "imageUrl": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=877955bb18f10399b408702fe2050568",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-29T19:16:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": true
+    },
+    {
+      "title": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
+      "description": "The selection of a new Bogd Gegeen – the Mongolian leader of Tibetan Buddhism – in a centuries-old rite was supported by the Dalai Lama, stoking tensions with China.",
+      "url": "https://www.smh.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.6775431861804223%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_135/t_crop_custom/q_86%2Cf_auto/03928b5844fac9783d4f004ab7acacb4a5d843d5",
+      "source": "SMH.com.au",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:28:22Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "description": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-29T19:28:06Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "King Salman receives written message from Chinese president",
+      "description": "King Salman receives written message from Chinese president",
+      "url": "https://www.arabnews.com/saudi-arabia/king-salman-receives-written-message-from-chinese-president-3018211",
+      "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798572371040-01913cde7bfac30a.jpg",
+      "source": "Arab News",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:27:36Z",
+      "category": "politics",
+      "region": "🇫🇷 法国",
+      "urgent": false
+    },
+    {
+      "title": "Russia seeks to revive Arctic Council",
+      "description": "Russian Foreign Ministry's Department of European Affairs Director Vladislav Maslennikov stated on Tuesday that Russia is trying to revive cooperation within the Arctic Council.",
+      "url": "https://www.azernews.az/region/270129.html",
+      "imageUrl": "https://www.azernews.az/media/2026/12/29/417975.jpg",
+      "source": "AzerNews",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:26:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Trump admin. defends Cuba strikes at U.N. Security Council meeting as world leaders condemn attack",
+      "description": "Mike Waltz, the U.S. ambassador to the United Nations, argued that Cuba's weapons could be used against critical American infrastructure and shipping lanes in the Caribbean. Cuba has denied any plans ",
+      "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/2e65cdfbfeb250574c689908b73f8b39b0fb660a44d7ebdf035d0a18473d0c18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3854741a-3dc5-4fca-a628-21aa5fdb6cf9",
+      "source": "Yahoo",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:23:26Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana - live",
+      "description": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b33f4448f08571f4744cd78",
+      "imageUrl": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=946e5e324050297ad9fe8fbbc759cbce",
+      "source": "The Guardian",
+      "authoritative": true,
+      "publishedAt": "2026-12-29T19:23:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "'I will not be lectured': US, Cuba envoys clash at emergency UN meeting",
+      "description": "The UN chief says the US airstrikes on a Havana shipyard broke international law, as criticism grows from rivals and allies alike.",
+      "url": "https://www.1news.co.nz/2026/12/30/i-will-not-be-lectured-us-cuba-envoys-clash-at-emergency-un-meeting/",
+      "imageUrl": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/members-gather-for-a-security-council-meeting-at-united-nati-YBA6DXKTGBG2JPVSXIHJTBJM3A.png?auth=65f213de75839a9f9624ed2eaf88764588f6863fd18f3187c838d5739ed35112&quality=70&width=600&height=315&focal=874%2C457",
+      "source": "1News",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:17:53Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "American tourists warned to avoid crowds in South Asian country over homemade bomb risks",
+      "description": "The US Embassy in Dhaka warned Americans in Bangladesh to avoid crowds due to reports of homemade cocktail explosives in foreign-frequented areas.",
+      "url": "https://nypost.com/2026/12/29/world-news/american-tourists-warned-to-avoid-crowds-in-south-asian-country-over-homemade-bomb-risks/",
+      "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42932876.jpg?quality=75&strip=all&w=1200",
+      "source": "New York Post",
+      "authoritative": false,
+      "publishedAt": "2026-12-29T19:15:00Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

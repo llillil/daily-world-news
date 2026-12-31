@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T07:38:22.946Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Latin American Fighters Help Ukraine；Justice elusive for Rohingya；Cash For Houses Pro Releases。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "conflict": 1,
+      "policy": 1,
+      "politics": 7,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Latin American Fighters Help Ukraine Liberate Three Kharkiv Border Villages",
+      "description": "Most enlisted troops are Columbians or Brazilians but there are smaller contingents of Argentinians, Mexicans, Chileans, Paraguayans, and Uruguayans.",
+      "url": "https://www.kyivpost.com/post/94253",
+      "imageUrl": "https://static.kyivpost.com/storage/2026/03/05/02e3b0d69372eaf9b772933b0f5a17fa.jpg?w=1200&q=78&f=jpg&hash=L667suxfxJK/YiND5l6nCg",
+      "source": "Kyiv Post",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:37:46Z",
+      "category": "conflict",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Justice elusive for Rohingya",
+      "description": "THE International Court of Justice's (ICJ) November 19 genocide verdict in The Gambia vs Myanmar is a textbook case of justice. For a people denied what political theorist Hannah Arendt called 'the ri",
+      "url": "https://www.tribuneindia.com/news/comment/justice-elusive-for-rohingya/",
+      "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYThiNzQ2MGIwLTA0ODgtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+      "source": "The Tribune",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:37:45Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Cash For Houses Pro Releases Five Free Guides for Tampa Homeowners Facing a Difficult Sale",
+      "description": "Cash For Houses Pro Releases Five Free Guides for Tampa Homeowners Facing a Difficult Sale",
+      "url": "https://www.manilatimes.net/2026/12/31/tmt-newswire/globenewswire/cash-for-houses-pro-releases-five-free-guides-for-tampa-homeowners-facing-a-difficult-sale/2499317",
+      "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1411062.jpg",
+      "source": "The Manila Times",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:37:43Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "United Nations Volunteer (UNV) Programme 2027: Global Opportunities and How to Apply",
+      "description": "The United Nations Volunteers (UNV) Programme 2027 offers individuals an opportunity to contribute to international development, humanitarian assistance,",
+      "url": "https://www.globalsouthopportunities.com/2026/12/30/unv-6/",
+      "imageUrl": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/12/images-69.png",
+      "source": "Global South Opportunities",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:37:08Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "UAE Update Its Work Permit For Foreign Workers, Releases How to Apply",
+      "description": "UAE's MoHRE has moved work permit applications online, introducing system integration, digital data verification and online fee payment for employers hiring talent.",
+      "url": "https://yen.com.gh/world/asia/318297-uae-update-work-permit-foreign-workers-releases-how-apply/",
+      "imageUrl": "https://cdn.yen.com.gh/images/1200x675/0b8b9bbbf7cccadd.jpeg?v=1",
+      "source": "Yen News",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:35:21Z",
+      "category": "politics",
+      "region": "🇺🇦 乌克兰",
+      "urgent": false
+    },
+    {
+      "title": "Russia restoring WWII runways near Estonia, minister says",
+      "description": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outle",
+      "url": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
+      "imageUrl": "https://meduza.io/imgly/share/1798658928/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
+      "source": "Meduza",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:28:00Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Lost Great Church of Jesus larger than the White House uncovered after 1,000 years buried beneath desert",
+      "description": "Lost Great Church of Jesus larger than the White House uncovered after 1,000 years buried beneath desert . A cathedral more expansive than the White House has emerged from the Sudanese desert, having ",
+      "url": "https://www.gbnews.com/science/lost-great-church-of-jesus-uncovered-sudan",
+      "imageUrl": "https://www.gbnews.com/media-library/the-great-church-of-jesus.webp?id=69050490&width=1200&height=600&coordinates=0%2C100%2C0%2C146",
+      "source": "GB News",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:23:26Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "description": "Experts say new AI-assisted hacking tools have outpaced cyber defence capabilities, leaving many public institutions and companies vulnerable to intruders.",
+      "url": "https://www.channelnewsasia.com/world/france-ai-hacks-parliament-site-6743641",
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--SGiws32E--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T115206Z_1_LYNXMPEMBT0O9_RTROPTP_3_FRANCE-BUDGET.JPG?itok=892sC59h",
+      "source": "CNA",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:23:00Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Cuba talks to spare island’s population",
+      "description": "Russia pounds Ukraine on eve of truce; Meta AI chief apologises for using a slur; Cash run in Canada after government’s cyber warning. Follow live.",
+      "url": "https://www.afr.com/politics/federal/pope-leo-urges-us-cuba-talks-to-spare-island-s-population-20261231-p61pfh",
+      "imageUrl": "https://static.ffx.io/images/$zoom_1.0202%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_22/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_live_no_age_social_wm/c2c606606784f97f7f483ec83dd2ac568c65f611",
+      "source": "AFR",
+      "authoritative": false,
+      "publishedAt": "2026-12-30T19:18:00Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "survivor group you hope to never join",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "url": "https://www.bbc.com/news/articles/cmwy07x8xn96o",
+      "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
+      "source": "BBC",
+      "authoritative": true,
+      "publishedAt": "2026-12-30T19:17:46Z",
+      "category": "politics",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    }
+  ]
+}

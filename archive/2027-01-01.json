@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T07:50:34.215Z",
+  "sources": "GNews",
+  "aiSummary": "今日聚焦国际政治领域。热点议题包括：Ukraine Continues Efforts to Sell；Foreign Minister Abbas Araghchi warns；World news live updates: Donald。本日共收录 10 条重要国际新闻。",
+  "stats": {
+    "totalArticles": 10,
+    "urgentCount": 0,
+    "estimatedReadMinutes": 2,
+    "categories": {
+      "politics": 4,
+      "conflict": 2,
+      "policy": 3,
+      "tech": 1
+    }
+  },
+  "articles": [
+    {
+      "title": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships",
+      "description": "Ukraine’s National Agency for Asset Recovery and Management (ARMA) has released a tender for an independent appraisal of one of the vessels the countr...",
+      "url": "https://maritime-executive.com/article/ukraine-continues-efforts-to-sell-ragtag-fleet-of-seized-ships",
+      "imageUrl": "https://maritime-executive.com/media/images/article/Photos/Vessels_Small/Anka-seized-cargo-ship-Ukraine.jpg",
+      "source": "The Maritime Executive",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:50:30Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "Foreign Minister Abbas Araghchi warns of all-out warfare as US officials weigh new strikes",
+      "description": "Meanwhile, American intelligence assessments have not determined that Cuba is developing missiles that can hit the US – a key justification for Donald Trump’s attack this week.",
+      "url": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
+      "imageUrl": "https://static.ffx.io/images/$zoom_0.4203817663817664%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_200%2C$y_40/t_crop_custom/q_86%2Cf_auto/d4abc4d260a23399cc100c24ec15eef40bf01fe0",
+      "source": "SMH.com.au",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:41:31Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "World news live updates: Donald Trump signs sweeping ban on cars from foreign countries",
+      "description": "Welcome to our live coverage of world events.",
+      "url": "https://www.news.com.au/world/world-news-live-updates-kevin-rudd-labels-meta-ai-chief-a-tool-after-controversial-remarks-leak/live-coverage/c5bd7dfb4301832c1e9fc86cc187ef14",
+      "imageUrl": "https://content.api.news/v3/images/bin/881a0cafa08479f99a41fd067dbb67a2",
+      "source": "News.com.au",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:31:24Z",
+      "category": "policy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Pursuing Accountability for the Gaza Genocide and the Future of the Law-Based Global Order",
+      "description": "The global struggle to hold Israel accountable for war crimes in Gaza represents one of the most significant stress…",
+      "url": "https://arabcenterdc.org/resource/pursuing-accountability-for-the-gaza-genocide-and-the-future-of-the-law-based-global-order/",
+      "imageUrl": "https://arabcenterdc.org/wp-content/uploads/2026/12/Gaza-Book-Front-Cover-Final.png",
+      "source": "Arab Center Washington DC",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:30:00Z",
+      "category": "policy",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Kazakhstan reached important milestone on the path toward strengthening its sovereignty - Tokayev",
+      "description": "While addressing the nation on the New Year’s Eve, President Kassym-Jomart Tokayev of Kazakhstan admitted that the country still faces many challenges, Qazinform News Agency reports.",
+      "url": "https://qazinform.com/news/kazakhstan-reached-important-milestone-on-the-path-toward-strengthening-its-sovereignty-tokayev-a03324",
+      "imageUrl": "https://img.inform.kz/kazinform-photobank/media/2026-12-31/2eb09a92-d4b6-452c-98c6-9aa160a58416.jpeg",
+      "source": "Qazinform",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:23:59Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    },
+    {
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "description": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36970008119-1798739712.jpg?resize=1920%2C1440",
+      "source": "Al Jazeera",
+      "authoritative": true,
+      "publishedAt": "2026-12-31T19:18:47Z",
+      "category": "policy",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Since the start of the New Year’s ceasefire, the ceasefire has been violated nearly 4,000 times - General Staff",
+      "description": "Since the 48-hour ceasefire took effect on December 30 at 11:01 p.m., Russian forces had committed 3,940 violations of the ceasefire as of 8:00 p.m. on December 31. This was reported by the General St",
+      "url": "https://ua.news/en/war-vs-rf/z-pochatku-novorichnogo-peremiria-porushila-rezhim-tishi-maizhe-4-000-raziv-genshtab",
+      "imageUrl": "https://cdn-cabinet.ua.news/uploads/images/okupanty153434.webp",
+      "source": "UA.NEWS",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:16:20Z",
+      "category": "tech",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+      "description": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
+      "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-donald-trump-ew-138p-a22879.jpg",
+      "source": "NBC News",
+      "authoritative": true,
+      "publishedAt": "2026-12-31T19:11:43Z",
+      "category": "politics",
+      "region": "🇷🇺 俄罗斯",
+      "urgent": false
+    },
+    {
+      "title": "Foreign Minister Abbas Araghchi says Iran 'ready for war' as Trump weighs fresh strikes",
+      "description": "Oil prices rose 6 per cent following news the US president was considering a return to military action.",
+      "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/7ad6eab2a07bb94d42821e35d90a06a4?impolicy=wcms_watermark_news&cropH=2523&cropW=4486&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "authoritative": true,
+      "publishedAt": "2026-12-31T19:09:38Z",
+      "category": "conflict",
+      "region": "🇺🇸 美国",
+      "urgent": false
+    },
+    {
+      "title": "What is time? A philosopher explains",
+      "description": "First, you need to understand how a rock can be a hammer.",
+      "url": "https://theconversation.com/what-is-time-a-philosopher-explains-296145",
+      "imageUrl": "https://images.theconversation.com/files/778288/original/file-20261214-62-vwr7hm.jpg?ixlib=rb-4.1.1&rect=0%2C308%2C3253%2C1626&q=45&auto=format&w=1356&h=668&fit=crop",
+      "source": "The Conversation",
+      "authoritative": false,
+      "publishedAt": "2026-12-31T19:09:32Z",
+      "category": "politics",
+      "region": "🇩🇪 德国",
+      "urgent": false
+    }
+  ]
+}
